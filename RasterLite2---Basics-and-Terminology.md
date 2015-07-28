@@ -1,12 +1,12 @@
 Loading a RasterLite2 Image from a WMS-Server
 
-[<-- 'Database designing'] (RasterLite2-Index#commands) 
+[<-- 'Database Designing'] (RasterLite2-Index#database_designing) 
 
 [<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
 
 ---
 
-<a name="database_designing_index"/>
+<a name="rl2_basics"/>
 * `What does RasterLite2 offer (Basics - Terminology)`:
    * `Raster Coverages` 
          * Images / maps can be imported
