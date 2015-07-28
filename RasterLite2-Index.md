@@ -4,7 +4,7 @@ Main RasterLite2-Index Page
 ---
 <a name="database_creation"/>
 * `Database Designing`
-  * ['Collection of "How To's"'] (RL2_DATABASE_DESIGNING_INDEX)
+  * ['Basics and Terminology'] (RasterLite2---Basics-and-Terminology)
 
 <a name="commands"/>
 * `Commands`: (Note 20150611: this is outdated die to changes in the api)
