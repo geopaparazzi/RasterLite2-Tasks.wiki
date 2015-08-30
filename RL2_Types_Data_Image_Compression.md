@@ -54,7 +54,7 @@ Image / Pixel Types:
          * Data/Sample Types == *UINT8*
    * **no-no's**: 
       * bands <> *3* are **not** permitted
-      * Compression Type  == *CCITTFAX4*is **not** permitted
+      * Compression Type  == *CCITTFAX4* is **not** permitted
 * **MULTIBAND**:
    * **yesie's**:
       * Data/Sample Types == (*UINT8* and *UINT16*) are permitted
