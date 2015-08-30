@@ -1,0 +1,70 @@
+Data/Sample, Pixel/Image and Compression Types 
+* often needed for ['RL2_CreateRasterCoverage'] (RL2_CreateRasterCoverage)
+
+[--> 'List of Sql-Commands'] (Home#commands) 
+
+[<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
+
+---
+
+<a name="data_type"/>
+
+* **1-BIT**:
+* **2-BIT**:
+* **4-BIT**:
+* **INT8**:
+* **UINT8**:
+* **INT16**:
+* **UINT16**:
+* **INT32**:
+* **UINT32**:
+* **FLOAT**:
+* **DOUBLE**:
+
+---
+
+<a name="image_type"/>
+
+Image / Pixel Types:
+
+* **MONOCHROME**:
+
+* **PALETTE**:
+   * **no-no's**: 
+      * bands <> *1* are **not** permitted
+      * Data/Sample Types <> *1-BIT* are **not** permitted
+
+* **GRAYSCALE**:
+   * **no-no's**: 
+      * bands <> *1* are **not** permitted
+      * Data/Sample Types <> *2-BIT*, *4-BIT* and *UINT8* are **not** permitted
+      * Compression Type  == *CCITTFAX4* is **not** permitted
+* **RGB**:
+   * **no-no's**: 
+      * bands <> *3* are **not** permitted
+* **MULTIBAND**:
+* **DATAGRID**:
+
+---
+
+<a name="compression_type"/>
+
+* **NONE**:
+* **DEFLATE**:
+* **DEFLATE_NO**:
+* **LZMA**:
+* **LZMA_NO**:
+* **PNG**:
+* **JPEG**:
+* **LOSSY_WEBP**:
+* **LOSSLESS_WEBP**:
+* **CCITTFAX4**:
+* **CHARLS**:
+* **LOSSY_JP2**:
+* **LOSSLESS_JP2**:
+
+---
+
+2015-08-30: Mark Johnson, Berlin Germany
+
+---
