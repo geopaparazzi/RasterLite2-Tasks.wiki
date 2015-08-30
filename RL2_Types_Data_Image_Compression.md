@@ -40,7 +40,7 @@ That is where all of these conditions are being inforced.
       * Compression Types  == (*CCITTFAX4*) is **not** permitted
 * *INT8*:
    * **yesie's**:
-      * Compression Types  == (*NONE*,DEFLATE_*LZMA_*) are permitted
+      * Compression Types  == (*NONE*,*DEFLATE_?*,*LZMA_?*) are permitted
       * Image/Pixel Types == (*DATAGRID*) is permitted
 * *UINT8*:
    * **yesie's**:
