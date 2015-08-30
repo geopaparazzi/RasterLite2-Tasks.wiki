@@ -87,17 +87,28 @@ SELECT RL2_CreateRasterCoverage
 ```sql
 SELECT RL2_CreateRasterCoverage
 (
- '1926.berlin_eiskeller', -- chosen name of raster_coverage
- 'UINT8', -- Data-Type of Image
- 'RGB', -- Image-Type of Image
- 3, -- Amount of Bands in the Image
- 'JPEG', -- chosen Compression to be used
- 80, -- quality, only used for JPEG
- 512, -- tile-size-x (to be stored in database)
- 512, -- tile-size-y (to be stored in database)
- 3068, -- srid of Image being read
- 0.613093934749288, -- Resolution / Pixel size.x (horizontal)
- 0.613014775227916 -- Resolution / Pixel size.y (vertical)
+ -- chosen name of raster_coverage
+ '1926.berlin_eiskeller', 
+ -- Data-Type of Image
+ 'UINT8', 
+ -- Image-Type of Image
+ 'RGB', 
+ -- Amount of Bands in the Image
+ 3, 
+ -- chosen Compression to be used
+ 'JPEG', 
+ -- quality, only used for JPEG
+ 80, 
+ -- tile-size-x (to be stored in database)
+ 512, 
+ -- tile-size-y (to be stored in database)
+ 512, 
+ -- srid of Image being read
+ 3068, 
+ -- Resolution / Pixel size.x (horizontal)
+ 0.613093934749288, 
+ -- Resolution / Pixel size.y (vertical)
+ 0.613014775227916 
 );
 -- sqlite3_step() error: INSERT INTO raster_coverages "insert on raster_coverages violates constraint: invalid nodata_pixel"
 ```
