@@ -28,8 +28,14 @@ Data/Sample, Pixel/Image and Compression Types
 Image / Pixel Types:
 
 * **MONOCHROME**:
+   * **no-no's**:
+      * bands <> *1* are **not** permitted
+      * Compression Types  == (*CHARLS*, * *_WEBP* and * *_JP2*) are **not** permitted
+      * Data/Sample Types <> *1-BIT* are **not** permitted
 
 * **PALETTE**:
+   * **yesie's**:
+      * all Compression Types are  permitted
    * **no-no's**: 
       * bands <> *1* are **not** permitted
       * Data/Sample Types <> *1-BIT* are **not** permitted
@@ -37,12 +43,27 @@ Image / Pixel Types:
 * **GRAYSCALE**:
    * **no-no's**: 
       * bands <> *1* are **not** permitted
-      * Data/Sample Types <> *2-BIT*, *4-BIT* and *UINT8* are **not** permitted
       * Compression Type  == *CCITTFAX4* is **not** permitted
+      * Data/Sample Types <> (*2-BIT*, *4-BIT* or *UINT8*) are **not** permitted
+
 * **RGB**:
+   * **yesie's**:
+      * all Compression Types are permitted
+      * all Data/Sample Types are permitted
    * **no-no's**: 
       * bands <> *3* are **not** permitted
 * **MULTIBAND**:
+   * **yesie's**:
+      * Data/Sample Types == (*UINT8* and *UINT16*) are permitted
+      * bands (<> *3* or *4*) **only** the following Compression Types are allowed:
+         * (*NONE* and *DEFLATE_* *)
+      * Compression Type  == * *_WEBP* is **only** permitted with
+         * Data/Sample Types == *UINT8*
+      * Compression Type  == *LOSSLESS_JP2* is **only** permitted with
+         * Data/Sample Types == *UINT16*
+   * **no-no's**: 
+      * bands (== *1*) and (> 255) are **not** permitted
+      * Compression Type  == (*CCITTFAX4* and *JPEG*) are **not** permitted
 * **DATAGRID**:
 
 ---
