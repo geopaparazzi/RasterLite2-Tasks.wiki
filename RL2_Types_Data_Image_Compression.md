@@ -26,7 +26,7 @@ That is where all of these conditions are being inforced.
 
 * *1-BIT*:
    * **yesie's**:
-      * Compression Types  == (*NONE*,DEFLATE_*,LZMA_*, *CCITTFAX4* and *PNG*) are permitted
+      * Compression Types  == (*NONE*,*DEFLATE_?*,*LZMA_?*, *CCITTFAX4* and *PNG*) are permitted
       * Image/Pixel Types == (*MONOCHROME*,*PALETTE*) are permitted
 * *2-BIT*:
    * **yesie's**:
