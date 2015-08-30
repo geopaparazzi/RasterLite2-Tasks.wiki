@@ -1,0 +1,97 @@
+Loading a RasterLite2 Image from a Geo-Referenced File
+
+[--> 'List of Sql-Commands'] (Home#commands) 
+
+[<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
+
+---
+
+Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list]] 
+   * RL2_LoadRaster(text coverage, text sample_type, text pixel_type,
+                      int num_bands, text compression, int quality,
+                      int tile_width, int tile_height, int srid,
+                      double horz_res, double vert_res, BLOB no_data,
+                      int strict_resolution, int mixed_resolutions,
+                      int section_paths, int section_md5,
+                      int section_summary)
+
+---
+
+**Parameters** [*optional parameters*]:
+   * **coverage**:  chosen name of raster_coverage
+   * **sample_type**: 
+   * **pixel_type**:
+   * **num_bands**:
+   * **compression**:
+   * **quality**:
+   * **tile_width**:
+   * **tile_height**:
+   * **horz_res**:
+   * [*vert_res*]:  (0= if geotiff, 1= if worldfile)
+   * [*no_data*]: set the non-default nodata values for the bands
+      * how this BLOB is to created is unknown 
+```sql
+UPDATE raster_coverages SET nodata_pixel = RL2_SetPixelValue(nodata_pixel,0,192) WHERE coverage_name = '1750.berlin_schmettau';
+UPDATE raster_coverages SET nodata_pixel = RL2_SetPixelValue(nodata_pixel,1,192) WHERE coverage_name = '1750.berlin_schmettau';
+UPDATE raster_coverages SET nodata_pixel = RL2_SetPixelValue(nodata_pixel,2,192) WHERE coverage_name = '1750.berlin_schmettau';
+```
+   * [*strict_resolution*]: 0=no, 1=yes
+   * [*mixed_resolutions*]:0=no, 1=yes
+      * when using ['RL2_LoadRaster'] (RL2_LoadRaster)
+         * this should always be **0**
+      * when using ['RL2_LoadRasterFromdir'] (RL2_LoadRasterFromDir)
+         * this can be **0**
+            * when all of the Images have the same resolution
+               * which is *often* **not** the case
+         * this **must** be **1**
+            * when **not** all of the Images have the same resolution
+   * [*section_paths*]:
+   * [*section_md5*]:
+   * [*section_summarys*]:
+
+---
+
+* Sample for a GeoTiff
+  * **without** a world-file
+
+```sql
+SELECT RL2_CreateRasterCoverage
+(
+ '1750.berlin_schmettau', -- chosen name of raster_coverage
+ 'UINT8', -- Data-Type of Image
+ 'RGB', -- Image-Type of Image
+ 3, -- Amount of Bands in the Image
+ 'JPEG', -- chosen Compression to be used
+ 80, -- quality, only used for JPEG
+ 512, -- tile-size-x (to be stored in database)
+ 512, -- tile-size-y (to be stored in database)
+ 3068, -- srid of Image being read
+ 0.538783180039355 -- Resolution / Pixel size.x  (horizontal)
+);
+```
+
+* Sample for a GeoTiff
+  * **with** a world-file
+
+```sql
+SELECT RL2_LoadRaster
+(
+  -- chosen name of raster_coverage
+ '1926.berlin_eiskeller',
+ -- path to file to be loaded
+ '../berlin_images/1926.berlin_eiskeller.4000.tif', 
+ -- with_worldfile (0= if geotiff, 1= if worldfile)
+ 1, 
+  -- force srid (mainly needed when using world_files - where the srid is not included)
+ 3068,
+ -- pyramidize
+ 0, 
+ -- transaction
+ 1 
+);
+```
+
+
+2015-08-30: Mark Johnson, Berlin Germany
+
+---
