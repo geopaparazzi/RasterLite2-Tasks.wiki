@@ -12,7 +12,7 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
 
 ...
 
-**Parameters** [optional paramaters]:
+**Parameters** [*optional parameters*]:
    * **coverage**:  chosen name of raster_coverage
    * **path_to_raster**: path to file to be loaded
    * [*with_worldfile*]:  (0= if geotiff, 1= if worldfile)
