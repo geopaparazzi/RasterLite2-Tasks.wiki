@@ -49,7 +49,7 @@ That is where all of these conditions are being inforced.
       * Compression Types  == (*CCITTFAX4*) is **not** permitted
 * *INT16*:
    * **yesie's**:
-      * Compression Types  == (*NONE*,DEFLATE_*,LZMA_*) are permitted
+      * Compression Types  == (*NONE*,*DEFLATE_?*,*LZMA_?*) are permitted
       * Image/Pixel Types == (*DATAGRID*) is permitted
 * *UINT16*:
    * **yesie's**:
@@ -58,19 +58,19 @@ That is where all of these conditions are being inforced.
       * Compression Types  == (*CCITTFAX4*) is **not** permitted
 * *INT32*:
    * **yesie's**:
-      * Compression Types  == (*NONE*,DEFLATE_*,LZMA_*) are permitted
+      * Compression Types  == (*NONE*,*DEFLATE_?*,*LZMA_?*) are permitted
       * Image/Pixel Types == (*DATAGRID*) is permitted
 * *UINT32*:
    * **yesie's**:
-      * Compression Types  == (*NONE*,DEFLATE_*,LZMA_*) are permitted
+      * Compression Types  == (*NONE*,*DEFLATE_?*,*LZMA_?*) are permitted
       * Image/Pixel Types == (*DATAGRID*) is permitted
 * *FLOAT*:
    * **yesie's**:
-      * Compression Types  == (*NONE*,DEFLATE_*,LZMA_*) are permitted
+      * Compression Types  == (*NONE*,*DEFLATE_?*,*LZMA_?*) are permitted
       * Image/Pixel Types == (*DATAGRID*) is permitted
 * *DOUBLE*:
    * **yesie's**:
-      * Compression Types  == (*NONE*,DEFLATE_*,LZMA_*) are permitted
+      * Compression Types  == (*NONE*,*DEFLATE_?*,*LZMA_?*) are permitted
       * Image/Pixel Types == (*DATAGRID*) is permitted
 
 ---
