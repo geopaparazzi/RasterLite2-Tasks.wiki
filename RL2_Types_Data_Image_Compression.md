@@ -17,7 +17,8 @@ Look into the sql-text of the
 * `raster_coverages`
    * `BEFORE INSERT` triggers
 
-That is where all of these conditions are being unforced.
+That is where all of these conditions are being inforced.
+
 ---
 
 <a name="data_type"/>
@@ -25,42 +26,56 @@ That is where all of these conditions are being unforced.
 
 * **1-BIT**:
    * **yesie's**:
+      * Compression Types  == (*NONE*,*DEFLATE_* *,*LZMA_* *, *CCITTFAX4* and *PNG*) are permitted
       * Image/Pixel Types == (*MONOCHROME*,*PALETTE*) are permitted
 * **2-BIT**:
    * **yesie's**:
       * Image/Pixel Types == (*GRAYSCALE*) is permitted
+   * **no-no's**:
+      * Compression Types  == (**CCITTFAX4* ) is **not** permitted
 * **4-BIT**:
    * **yesie's**:
       * Image/Pixel Types == (*GRAYSCALE*) is permitted
+   * **no-no's**:
+      * Compression Types  == (**CCITTFAX4* ) is **not** permitted
 * **INT8**:
    * **yesie's**:
+      * Compression Types  == (*NONE*,*DEFLATE_* *,*LZMA_* *) are permitted
       * Image/Pixel Types == (*DATAGRID*) is permitted
 * **UINT8**:
    * **yesie's**:
       * Image/Pixel Types == (*GRAYSCALE*,*RGB*,*MULTIBAND*,*DATAGRID*) are permitted
+   * **no-no's**:
+      * Compression Types  == (**CCITTFAX4* ) is **not** permitted
 * **INT16**:
    * **yesie's**:
+      * Compression Types  == (*NONE*,*DEFLATE_* *,*LZMA_* *) are permitted
       * Image/Pixel Types == (*DATAGRID*) is permitted
 * **UINT16**:
    * **yesie's**:
       * Image/Pixel Types == (*RGB*,*MULTIBAND*,*DATAGRID*) are permitted
+   * **no-no's**:
+      * Compression Types  == (**CCITTFAX4* ) is **not** permitted
 * **INT32**:
    * **yesie's**:
+      * Compression Types  == (*NONE*,*DEFLATE_* *,*LZMA_* *) are permitted
       * Image/Pixel Types == (*DATAGRID*) is permitted
 * **UINT32**:
    * **yesie's**:
+      * Compression Types  == (*NONE*,*DEFLATE_* *,*LZMA_* *) are permitted
       * Image/Pixel Types == (*DATAGRID*) is permitted
 * **FLOAT**:
    * **yesie's**:
+      * Compression Types  == (*NONE*,*DEFLATE_* *,*LZMA_* *) are permitted
       * Image/Pixel Types == (*DATAGRID*) is permitted
 * **DOUBLE**:
    * **yesie's**:
+      * Compression Types  == (*NONE*,*DEFLATE_* *,*LZMA_* *) are permitted
       * Image/Pixel Types == (*DATAGRID*) is permitted
 
 ---
-
 <a name="image_type"/>
-*Image / Pixel Types*:
+*Image/Pixel Types*:
 
 * **MONOCHROME**:
    * **no-no's**:
@@ -70,7 +85,7 @@ That is where all of these conditions are being unforced.
 
 * **PALETTE**:
    * **yesie's**:
-      * all Compression Types are  permitted
+      * all Compression Types are permitted
    * **no-no's**: 
       * bands <> *1* are **not** permitted
       * Data/Sample Types <> *1-BIT* are **not** permitted
@@ -110,20 +125,43 @@ That is where all of these conditions are being unforced.
       * bands <> *1* are **not** permitted
       * Data/Sample Types == (*1-BIT*, *2-BIT* and *4-BIT*)  are **not** permitted
 ---
-
 <a name="compression_type"/>
 *Compression Types:*
 
 * **NONE**:
+   * **yesie's**:
+      * all Data/Sample Types are permitted
+      * all Image/Pixel Types are permitted
 * **DEFLATE**:
+   * **yesie's**:
+      * all Data/Sample Types are permitted
+      * all Image/Pixel Types are permitted
 * **DEFLATE_NO**:
+   * **yesie's**:
+      * all Data/Sample Types are permitted
+      * all Image/Pixel Types are permitted
 * **LZMA**:
+   * **yesie's**:
+      * all Data/Sample Types are permitted
+      * all Image/Pixel Types are permitted
 * **LZMA_NO**:
+   * **yesie's**:
+      * all Data/Sample Types are permitted
+      * all Image/Pixel Types are permitted
 * **PNG**:
+      * Image/Pixel Types == (*MONOCHROM*,*GRAYSCALE*,*PALETTE*,*RGB*) are permitted
+      * Image/Pixel Types == (*MULTIBAND*,*DATAGRID*) are **only** permitted with
+         * for bands (== *3* or *4*)
+            * Data/Sample Types == (*UINT8* and *UINT16*)
+   * **no-no's**: 
+      * Data/Sample Types == (*UINT32*, *DOUBLE* and *FLOAT*)  are **not** permitted
 * **JPEG**:
 * **LOSSY_WEBP**:
 * **LOSSLESS_WEBP**:
 * **CCITTFAX4**:
+   * **yesie's**:
+      * Data/Sample Types == *1-BIT* is permitted
+      * Image/Pixel Types == *MONOCHROME* is permitted
 * **CHARLS**:
 * **LOSSY_JP2**:
 * **LOSSLESS_JP2**:
