@@ -7,13 +7,13 @@ Loading a RasterLite2 Image from a Geo-Referenced File
 ---
 
 Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list]] 
-   * RL2_LoadRaster(text coverage, text sample_type, text pixel_type,
+   * RL2_CreateRasterCoverage(**text coverage, text sample_type, text pixel_type,
                       int num_bands, text compression, int quality,
                       int tile_width, int tile_height, int srid,
-                      double horz_res, double vert_res, BLOB no_data,
+                      double horz_res** *, double vert_res, BLOB no_data,
                       int strict_resolution, int mixed_resolutions,
                       int section_paths, int section_md5,
-                      int section_summary)
+                      int section_summary*)
 
 ---
 
@@ -68,16 +68,26 @@ UPDATE raster_coverages SET nodata_pixel = RL2_SetPixelValue(nodata_pixel,2,192)
 ```sql
 SELECT RL2_CreateRasterCoverage
 (
- '1750.berlin_schmettau', -- chosen name of raster_coverage
- 'UINT8', -- Data-Type of Image
- 'RGB', -- Image-Type of Image
- 3, -- Amount of Bands in the Image
- 'JPEG', -- chosen Compression to be used
- 80, -- quality, only used for JPEG
- 512, -- tile-size-x (to be stored in database)
- 512, -- tile-size-y (to be stored in database)
- 3068, -- srid of Image being read
- 0.538783180039355 -- Resolution / Pixel size.x  (horizontal)
+-- chosen name of raster_coverage
+ '1750.berlin_schmettau', 
+ -- Data-Type of Image
+ 'UINT8', 
+ -- Image-Type of Image
+ 'RGB', 
+ -- Amount of Bands in the Image
+ 3, 
+ -- chosen Compression to be used
+ 'JPEG', 
+ -- quality, only used for JPEG
+ 80, 
+ -- tile-size-x (to be stored in database)
+ 512, 
+ -- tile-size-y (to be stored in database)
+ 512, 
+ -- srid of Image being read
+ 3068, 
+ -- Resolution / Pixel size.x/y  (horizontal/vertical)
+ 0.538783180039355 
 );
 ```
 
