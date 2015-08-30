@@ -12,17 +12,17 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
 
 ...
 
-Parameter [optional paramaters]:
-   * coverage:  chosen name of raster_coverage
-   * path_to_raster: path to file to be loaded
-   * [with_worldfile]:  (0= if geotiff, 1= if worldfile)
-   * [force_srid]: (0= if geotiff, 1= if worldfile)
+**Parameters** [optional paramaters]:
+   * **coverage**:  chosen name of raster_coverage
+   * **path_to_raster**: path to file to be loaded
+   * [*with_worldfile*]:  (0= if geotiff, 1= if worldfile)
+   * [*force_srid*]: (0= if geotiff, 1= if worldfile)
       * world files have no srid support build in
          * this value will set the srid to be used
       * geotif, **without** a world file
          * will ignore this value (can be 0)
-   * [pyramidize]: calls `RL2_Pyramidize` (not `RL2_PyramidizeMonolithic`)
-   * [transaction]:
+   * [*pyramidize*]: calls `RL2_Pyramidize` (not `RL2_PyramidizeMonolithic`)
+   * [*transaction*]:
 
 ---
 
