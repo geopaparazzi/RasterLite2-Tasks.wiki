@@ -150,6 +150,7 @@ That is where all of these conditions are being inforced.
       * all Data/Sample Types **are** permitted
       * all Image/Pixel Types **are** permitted
 * *PNG*:
+   * **yesie's**:
       * Image/Pixel Types == (*MONOCHROM*,*GRAYSCALE*,*PALETTE*,*RGB*) **are** permitted
       * Image/Pixel Types == (*MULTIBAND*,*DATAGRID*) are **only** permitted with
          * for bands (== *3* or *4*)
