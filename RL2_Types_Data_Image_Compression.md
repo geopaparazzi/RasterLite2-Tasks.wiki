@@ -32,12 +32,12 @@ That is where all of these conditions are being inforced.
    * **yesie's**:
       * Image/Pixel Types == (*GRAYSCALE*) is permitted
    * **no-no's**:
-      * Compression Types  == (**CCITTFAX4**) is **not** permitted
+      * Compression Types  == (*CCITTFAX4*) is **not** permitted
 * *4-BIT*:
    * **yesie's**:
       * Image/Pixel Types == (*GRAYSCALE*) is permitted
    * **no-no's**:
-      * Compression Types  == (**CCITTFAX4**) is **not** permitted
+      * Compression Types  == (*CCITTFAX4*) is **not** permitted
 * *INT8*:
    * **yesie's**:
       * Compression Types  == (*NONE*,*DEFLATE_* *,*LZMA_* *) are permitted
@@ -46,7 +46,7 @@ That is where all of these conditions are being inforced.
    * **yesie's**:
       * Image/Pixel Types == (*GRAYSCALE*,*RGB*,*MULTIBAND*,*DATAGRID*) are permitted
    * **no-no's**:
-      * Compression Types  == (**CCITTFAX4**) is **not** permitted
+      * Compression Types  == (*CCITTFAX4*) is **not** permitted
 * *INT16*:
    * **yesie's**:
       * Compression Types  == (*NONE*,*DEFLATE_* *,*LZMA_* *) are permitted
@@ -55,7 +55,7 @@ That is where all of these conditions are being inforced.
    * **yesie's**:
       * Image/Pixel Types == (*RGB*,*MULTIBAND*,*DATAGRID*) are permitted
    * **no-no's**:
-      * Compression Types  == (**CCITTFAX4**) is **not** permitted
+      * Compression Types  == (*CCITTFAX4*) is **not** permitted
 * *INT32*:
    * **yesie's**:
       * Compression Types  == (*NONE*,*DEFLATE_* *,*LZMA_* *) are permitted
