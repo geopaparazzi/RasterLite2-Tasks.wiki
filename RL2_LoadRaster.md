@@ -19,7 +19,7 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
    * [*force_srid*]: (0= if geotiff, 1= if worldfile)
       * world files have no srid support build in
          * this value will set the srid to be used
-      * geotif, **without** a world file
+      * geotiff, **without** a world file
          * will ignore this value (can be 0)
    * [*pyramidize*]: calls `RL2_Pyramidize` (not `RL2_PyramidizeMonolithic`)
    * [*transaction*]:
