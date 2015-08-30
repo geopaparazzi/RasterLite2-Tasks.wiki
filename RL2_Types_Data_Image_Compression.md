@@ -158,8 +158,17 @@ That is where all of these conditions are being inforced.
    * **no-no's**: 
       * Data/Sample Types == (*UINT32*, *DOUBLE* and *FLOAT*)  are **not** permitted
 * *JPEG*:
+      * Image/Pixel Types == (*GRAYSCALE*) **is** permitted
+      * Image/Pixel Type == (*RGB*) is **only** permitted with
+         * * Data/Sample Type == *UINT8*
 * *LOSSY_WEBP*:
+      * Image/Pixel Types == (*GRAYSCALE*) **is** permitted
+      * Image/Pixel Types == (*RGB*, *MULTIBAND*) are **only** permitted with
+         * * Data/Sample Type == *UINT8*
 * *LOSSLESS_WEBP*:
+      * Image/Pixel Types == (*GRAYSCALE*) **is** permitted
+      * Image/Pixel Types == (*RGB*, *MULTIBAND*) are **only** permitted with
+         * * Data/Sample Type == *UINT8*
 * *CCITTFAX4*:
    * **yesie's**:
       * Data/Sample Types == *1-BIT* **is** permitted
