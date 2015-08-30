@@ -26,8 +26,19 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
    * **quality**:
    * **tile_width**:
    * **tile_height**:
-   * **horz_res**:
-   * [*vert_res*]:  (0= if geotiff, 1= if worldfile)
+   * **horz_res**: the resolution to store the image in the database
+      * when **vert_res** is **NOT** used
+         * this will also be used a the vertical (y) resolution 
+      * use the `gdalinfo` **first** ** Pixel size** value
+```
+Pixel Size = (0.542863255657581,-0.542863255657581)
+```
+   * [*vert_res*]: 
+      * use the `gdalinfo` **second** ** Pixel size** value
+         * the value **must** be positive (**0.542863255657581**)
+```
+Pixel Size = (0.542863255657581,-0.542863255657581)
+``` 
    * [*no_data*]: set the non-default nodata values for the bands
       * how this BLOB is to created is unknown 
 ```sql
@@ -52,7 +63,7 @@ UPDATE raster_coverages SET nodata_pixel = RL2_SetPixelValue(nodata_pixel,2,192)
 ---
 
 * Sample for a GeoTiff
-  * **without** a world-file
+  * where the x/horizontal and y/vertical resolution are **the same**
 
 ```sql
 SELECT RL2_CreateRasterCoverage
@@ -71,25 +82,27 @@ SELECT RL2_CreateRasterCoverage
 ```
 
 * Sample for a GeoTiff
-  * **with** a world-file
+  * where the x/horizontal and y/vertical resolution are **different**
 
 ```sql
-SELECT RL2_LoadRaster
+SELECT RL2_CreateRasterCoverage
 (
-  -- chosen name of raster_coverage
- '1926.berlin_eiskeller',
- -- path to file to be loaded
- '../berlin_images/1926.berlin_eiskeller.4000.tif', 
- -- with_worldfile (0= if geotiff, 1= if worldfile)
- 1, 
-  -- force srid (mainly needed when using world_files - where the srid is not included)
- 3068,
- -- pyramidize
- 0, 
- -- transaction
- 1 
+ '1926.berlin_eiskeller', -- chosen name of raster_coverage
+ 'UINT8', -- Data-Type of Image
+ 'RGB', -- Image-Type of Image
+ 3, -- Amount of Bands in the Image
+ 'JPEG', -- chosen Compression to be used
+ 80, -- quality, only used for JPEG
+ 512, -- tile-size-x (to be stored in database)
+ 512, -- tile-size-y (to be stored in database)
+ 3068, -- srid of Image being read
+ 0.613093934749288, -- Resolution / Pixel size.x (horizontal)
+ 0.613014775227916 -- Resolution / Pixel size.y (vertical)
 );
+-- sqlite3_step() error: INSERT INTO raster_coverages "insert on raster_coverages violates constraint: invalid nodata_pixel"
 ```
+
+
 
 
 2015-08-30: Mark Johnson, Berlin Germany
