@@ -49,9 +49,12 @@ Image / Pixel Types:
 * **RGB**:
    * **yesie's**:
       * all Compression Types are permitted
-      * all Data/Sample Types are permitted
+      * Data/Sample Types == (*UINT8* and *UINT16*) are permitted
+      * Compression Types  == (*JPEG*,* *_WEBP*) are **only** permitted with
+         * Data/Sample Types == *UINT8*
    * **no-no's**: 
       * bands <> *3* are **not** permitted
+      * Compression Type  == *CCITTFAX4*is **not** permitted
 * **MULTIBAND**:
    * **yesie's**:
       * Data/Sample Types == (*UINT8* and *UINT16*) are permitted
