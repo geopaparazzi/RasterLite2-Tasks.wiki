@@ -10,7 +10,7 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
    * RL2_LoadRaster(text coverage, text path_to_raster, int with_worldfile,
             int force_srid, int pyramidize, int transaction)
 
-...
+---
 
 **Parameters** [*optional parameters*]:
    * **coverage**:  chosen name of raster_coverage
