@@ -165,8 +165,37 @@ That is where all of these conditions are being inforced.
       * Data/Sample Types == *1-BIT* **is** permitted
       * Image/Pixel Types == *MONOCHROME* **is** permitted
 * *CHARLS*:
+   * **yesie's**:
+      * Image/Pixel Types == (*GRAYSCALE*,*RGB*) **are** permitted
+      * Image/Pixel Types == (*MULTIBAND*,*DATAGRID*) are **only** permitted with
+         * for bands (== *3* or *4*)
+            * Data/Sample Types == (*UINT8* and *UINT16*)
+   * **no-no's**: 
+      * Data/Sample Types == (*1-BIT*,*UINT32*, *DOUBLE* and *FLOAT*)  are **not** permitted
+* *PNG*:
+   * **yesie's**:
+      * Image/Pixel Types == (*GRAYSCALE*,*RGB*) **are** permitted
+      * Image/Pixel Types == (*MULTIBAND*,*DATAGRID*) are **only** permitted with
+         * for bands (== *3* or *4*)
+            * Data/Sample Types == (*UINT8* and *UINT16*)
+   * **no-no's**: 
+      * Data/Sample Types == (*UINT32*, *DOUBLE* and *FLOAT*)  are **not** permitted
 * *LOSSY_JP2*:
+   * **yesie's**:
+      * Image/Pixel Types == (*GRAYSCALE*,*RGB*) **are** permitted
+      * Image/Pixel Types == (*MULTIBAND*,*DATAGRID*) are **only** permitted with
+         * for bands (== *3* or *4*)
+            * Data/Sample Types == (*UINT8* and *UINT16*)
+   * **no-no's**: 
+      * Data/Sample Types == (*1-BIT*,*UINT32*, *DOUBLE* and *FLOAT*)  are **not** permitted
 * *LOSSLESS_JP2*:
+   * **yesie's**:
+      * Image/Pixel Types == (*GRAYSCALE*,*RGB*) **are** permitted
+      * Image/Pixel Types == (*MULTIBAND*,*DATAGRID*) are **only** permitted with
+         * for bands (== *3* or *4*)
+            * Data/Sample Types == (*UINT8* and *UINT16*)
+   * **no-no's**: 
+      * Data/Sample Types == (*1-BIT*,*UINT32*, *DOUBLE* and *FLOAT*)  are **not** permitted
 
 ---
 
