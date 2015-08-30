@@ -7,11 +7,13 @@ Data/Sample, Pixel/Image and Compression Types
 
 ---
 **Tip**:
+
 When in doubt about:
 * under what conditions
    * who belongs to what
-      * can be used where
-Look into the sql-text of
+      * to be used where
+
+Look into the sql-text of the
 * `raster_coverages`
    * `BEFORE INSERT` triggers
 
