@@ -10,6 +10,7 @@ Main RasterLite2-Index Page
 * `Commands`: (as of 20150830)
    * ['RL2_CreateRasterCoverage'] (RL2_CreateRasterCoverage)
    * ['RL2_LoadRaster'] (RL2_LoadRaster)
+   * ['RL2_LoadRasterFromDir'] 
 
 ---
 
