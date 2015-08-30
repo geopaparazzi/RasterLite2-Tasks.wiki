@@ -17,6 +17,7 @@ Look into the sql-text of the
 * `raster_coverages`
    * `BEFORE INSERT` triggers
 
+That is where all of these conditions are being unforced.
 ---
 
 <a name="data_type"/>
@@ -27,10 +28,10 @@ Look into the sql-text of the
       * Image/Pixel Types == (*MONOCHROME*,*PALETTE*) are permitted
 * **2-BIT**:
    * **yesie's**:
-      * Image/Pixel Types == (*GRAYSCALE*,) are permitted
+      * Image/Pixel Types == (*GRAYSCALE*) is permitted
 * **4-BIT**:
    * **yesie's**:
-      * Image/Pixel Types == (*GRAYSCALE*,) are permitted
+      * Image/Pixel Types == (*GRAYSCALE*) is permitted
 * **INT8**:
    * **yesie's**:
       * Image/Pixel Types == (*DATAGRID*) is permitted
