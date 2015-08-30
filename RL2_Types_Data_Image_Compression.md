@@ -6,21 +6,53 @@ Data/Sample, Pixel/Image and Compression Types
 [<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
 
 ---
+**Tip**:
+When in doubt about:
+* under what conditions
+   * who belongs to what
+      * can be used where
+Look into the sql-text of
+* `raster_coverages`
+   * `BEFORE INSERT` triggers
+
+---
 
 <a name="data_type"/>
 *Data/Sample Types*:
 
 * **1-BIT**:
+   * **yesie's**:
+      * Image/Pixel Types == (*MONOCHROME*,*PALETTE*) are permitted
 * **2-BIT**:
+   * **yesie's**:
+      * Image/Pixel Types == (*GRAYSCALE*,) are permitted
 * **4-BIT**:
+   * **yesie's**:
+      * Image/Pixel Types == (*GRAYSCALE*,) are permitted
 * **INT8**:
+   * **yesie's**:
+      * Image/Pixel Types == (*DATAGRID*) is permitted
 * **UINT8**:
+   * **yesie's**:
+      * Image/Pixel Types == (*GRAYSCALE*,*RGB*,*MULTIBAND*,*DATAGRID*) are permitted
 * **INT16**:
+   * **yesie's**:
+      * Image/Pixel Types == (*DATAGRID*) is permitted
 * **UINT16**:
+   * **yesie's**:
+      * Image/Pixel Types == (*RGB*,*MULTIBAND*,*DATAGRID*) are permitted
 * **INT32**:
+   * **yesie's**:
+      * Image/Pixel Types == (*DATAGRID*) is permitted
 * **UINT32**:
+   * **yesie's**:
+      * Image/Pixel Types == (*DATAGRID*) is permitted
 * **FLOAT**:
+   * **yesie's**:
+      * Image/Pixel Types == (*DATAGRID*) is permitted
 * **DOUBLE**:
+   * **yesie's**:
+      * Image/Pixel Types == (*DATAGRID*) is permitted
 
 ---
 
