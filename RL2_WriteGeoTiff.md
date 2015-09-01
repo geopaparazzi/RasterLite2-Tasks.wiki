@@ -1,4 +1,4 @@
-Loading a RasterLite2 Image from a Geo-Referenced File
+Exporting an GeoTiff-Image from a Raster Coverage
 
 [--> 'List of Sql-Commands'] (Home#commands) 
 
@@ -7,7 +7,7 @@ Loading a RasterLite2 Image from a Geo-Referenced File
 ---
 
 Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list]] 
-   * RL2_CreateRasterCoverage(**text coverage, text geotiff_path, int width,
+   * RL2_WriteGeoTiff(**text coverage, text geotiff_path, int width,
               int height, BLOB geom, double horz_res** *,
               double vert_res, int with_worldfile,
               text compression, int tile_sz*)
