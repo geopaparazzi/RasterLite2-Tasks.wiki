@@ -22,7 +22,8 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
   * **into** 1 new Database (with then 2 Raster Coverages)
 
 ```sql
-ATTACH DATABASE "../source_db/1903.dritte_landesaufnahme_toscana_file.db" AS db_import;
+ATTACH DATABASE "../source_db/1903.dritte_landesaufnahme_toscana_file.db" 
+ AS db_import;
 -- -
 SELECT RL2_CopyRasterCoverage
 (
@@ -34,7 +35,8 @@ SELECT RL2_CopyRasterCoverage
 DETACH DATABASE db_import;
 ---
 SELECT DateTime('now'),'CopyRasterCoverage: from 1903.dritte_landesaufnahme_toscana_dir.db [dritte_landesaufnahme_toscana_dir]';
-ATTACH DATABASE "../source_db/1903.dritte_landesaufnahme_toscana_dir.db" AS db_import;
+ATTACH DATABASE "../source_db/1903.dritte_landesaufnahme_toscana_dir.db" 
+ AS db_import;
 SELECT RL2_CopyRasterCoverage
 (
   -- the prefix used when the Database was ATTACHed
