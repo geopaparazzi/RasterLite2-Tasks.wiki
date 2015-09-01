@@ -17,7 +17,7 @@ Main RasterLite2-Index Page
    * `Copy a Raster Coverage`:
       * ['RL2_CopyRasterCoverage']
    * `Exporting from a Raster Coverage`:
-      * ['RL2_WriteGeoTiff']
+      * ['RL2_WriteGeoTiff'](RL2_WriteGeoTiff)
 
 ---
 
