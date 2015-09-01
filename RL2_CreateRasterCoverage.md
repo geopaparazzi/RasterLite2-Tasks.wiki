@@ -123,9 +123,7 @@ SELECT RL2_CreateRasterCoverage
 -- sqlite3_step() error: INSERT INTO raster_coverages "insert on raster_coverages violates constraint: invalid nodata_pixel"
 ```
 
-
-
-
+---
 2015-08-30: Mark Johnson, Berlin Germany
 
 ---
