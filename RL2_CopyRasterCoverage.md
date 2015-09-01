@@ -7,7 +7,7 @@ Filling a Raster coverage with a specific (single) Image from a Geo-Referenced F
 ---
 
 Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list]] 
-   * RL2_CopyRasterCoverage(String db_prefix, String coverage_name, int transaction)
+   * RL2_CopyRasterCoverage(**String db_prefix, String coverage_name** *, int transaction*)
 
 ---
 
