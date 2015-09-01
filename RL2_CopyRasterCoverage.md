@@ -47,6 +47,13 @@ SELECT RL2_CopyRasterCoverage
 DETACH DATABASE db_import;
 ```
 
+Note:
+* this is causing an error that must be looked into:
+```sql
+CreateRasterCoveragesTable() error: table 'raster_coverages' already exists
+CreateStylingTables() error: table 'SE_external_graphics' already exists
+```
+   * failing with 0
 
 ---
 2015-09-01: Mark Johnson, Berlin Germany
