@@ -24,6 +24,7 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
       * when **vert_res** is **NOT** used
    * [*vert_res*]: 
    * [*with_worldfile*]: create a world file [0=no, 1=yes]
+   * [*compression*]:
    * [*tile_sz*]:
 
 ---
