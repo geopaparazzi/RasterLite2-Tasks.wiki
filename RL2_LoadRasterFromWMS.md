@@ -21,21 +21,30 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
       * A NULL section always implies processing the whole Coverage
    * **getmap_url**: 
    * **geom**: to define the area to retrieve
-   * **wms_version**: **1.1.1** of **1.3.0*
+   * **wms_version**: **1.1.1** or **1.3.0**
    * **wms_layer**:
-   * **wms_style**: when empty, 'default' will be used
+   * **wms_style**: this is a style offered by the wms-service
    * **horz_res**: the resolution to store the image in the database
       * when **vert_res** is **NOT** used
    * [*vert_res*]: 
    * [*opaque*]:
    * [*swap_xy*]:
+      * **1.1.1** : this should probably remain '0' (using x/y)
+      * **1.3.0** : 
+         * with '0' using y/x
+         * with '1' will act as if it is a **1.1.1** wms-service (using x/y)
    * [*proxy*]:
    * [*transaction*]:
 
 ---
 
 * Sample to retrieve a specific area around a specific point
-  * 1000 Meters around the Brandeburg Gate
+  * 1000 Meters around the Brandenburg Gate
+* many of these settings are based on the results of 
+
+```
+wget 'http://fbinter.stadt-berlin.de/fb/wms/senstadt/http://fbinter.stadt-berlin.de/fb/wms/senstadt/k_luftbild1928?SERVICE=WMS&REQUEST=GetCapabilities' -O Berlin_Luftbilder_1928.txt
+```
 
 ```sql
 SELECT RL2_LoadRasterFromWMS
@@ -45,17 +54,17 @@ SELECT RL2_LoadRasterFromWMS
  -- sectionName
  --- A NULL sectionName always implies processing the whole Coverage
  '1928.Berlin_Luftbilder.0250.3068',
- -- getMapUrl 
+ -- getMapUrl [GetMap/DCPType/HTTP/Get]
  'http://fbinter.stadt-berlin.de/fb/wms/senstadt/k_luftbild1928',
- --- 1000 Meters around the Brandeburger Gate
+ --- 1000 Meters around the Brandenburg Gate
  ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/2),3068)),
- -- wmsVersion 1.3.0 or '1.1.1',
+ -- wmsVersion [WMT_MS_Capabilities/version="1.1.1"]
  '1.1.1',
- -- wmsLayerName CASTORE_WMS
+ -- wmsLayerName [Layer/Name]
  '0',
- -- wmsLayerStyle <Name>default</Name>
+ -- wmsLayerStyle [Layer/Style/Name]
  'default',
- -- wmsImageFormat 
+ -- wmsImageFormat [GetMap/Format]
  'image/jpeg',
  -- wmsHorzPixelResolution
  0.280053796298,
@@ -63,7 +72,7 @@ SELECT RL2_LoadRasterFromWMS
  0.280053796298,
  -- opaque
  0,
- -- swap_xy
+ -- swap_xy [1.1.1 always 0]
  0,
  -- proxy
  '',
