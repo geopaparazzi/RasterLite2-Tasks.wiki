@@ -42,7 +42,7 @@ SELECT RL2_LoadRastersFromDir
 );
 ```
 
-
+---
 2015-09-01: Mark Johnson, Berlin Germany
 
 ---
