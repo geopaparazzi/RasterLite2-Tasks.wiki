@@ -16,7 +16,7 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
 
 **Parameters** [*optional parameters*]:
    * **coverage**:  chosen name of raster_coverage
-   * **geotiff_path**: 
+   * **geotiff_path**: file-name with path to export the Image to
    * **width**:
    * **height**:
    * **geom**:
@@ -37,6 +37,7 @@ SELECT RL2_WriteGeoTiff
 (
  -- raster_coverage
  '1928.berlin_luftbilder_1000_bb_tor', 
+ -- file-name with path
  '../berlin_images/1928.berlin_luftbilder_1000_bb_tor.3068.tif', 
  -- image-width based on extent of polygon and base-resolution
  (
