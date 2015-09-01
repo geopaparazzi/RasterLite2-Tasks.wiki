@@ -8,12 +8,16 @@ Main RasterLite2-Index Page
 
 <a name="commands"/>
 * `Commands`: (as of 20150830)
-   * ['RL2_CreateRasterCoverage'] (RL2_CreateRasterCoverage)
-   * ['RL2_LoadRaster'] (RL2_LoadRaster)
-   * ['RL2_LoadRasterFromDir'] 
+   * `Creating s Raster Coverage`:
+      * ['RL2_CreateRasterCoverage'](RL2_CreateRasterCoverage)
+   * `Filling a Raster Coverage`:
+      * ['RL2_LoadRaster'](RL2_LoadRaster)
+      * ['RL2_LoadRasterFromDir'](RL2_LoadRasterFromDir)
+   * `Exporting from a Raster Coverage`:
+      * ['RL2_WriteGeoTiff']
 
 ---
 
-2015-08-30: Mark Johnson, Berlin Germany
+2015-09-01: Mark Johnson, Berlin Germany
 
 ---
