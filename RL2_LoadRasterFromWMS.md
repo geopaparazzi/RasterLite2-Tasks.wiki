@@ -40,15 +40,25 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
 
 * Sample to retrieve a specific area around a specific point
   * 1000 Meters around the Brandenburg Gate
-* many of these settings are based on the results of 
+
+* Many of these settings are based on the results of 
 
 ```
 wget 'http://fbinter.stadt-berlin.de/fb/wms/senstadt/http://fbinter.stadt-berlin.de/fb/wms/senstadt/k_luftbild1928?SERVICE=WMS&REQUEST=GetCapabilities' -O Berlin_Luftbilder_1928.txt
 ```
 
+The following need to be extracted from the GetCapabilities results:
+* wms-version
+* wms-layer(s) to retrieve
+* wms-stlyes(s) to use when retrieving
+* image-type to retrieve
+* resolution
+   * if the original resolution is known, this should be used
+      * but this information is **rarely** offered
+
 ```sql
 SELECT RL2_LoadRasterFromWMS
-(
+( -- Time needed to complete: 31 minutes
  -- coverageName = Table-Name
  '1928.berlin_luftbilder_1000_bb_tor', 
  -- sectionName
@@ -80,6 +90,8 @@ SELECT RL2_LoadRasterFromWMS
  0
 );
 ```
+
+
 
 ---
 2015-09-01: Mark Johnson, Berlin Germany
