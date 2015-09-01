@@ -72,6 +72,8 @@ SELECT RL2_WriteGeoTiff
 );
 ```
 
+![Preview : 1000 Meters around the Brandenburg Gate](rl2_rastersfromwms/Project_1811/20150901.rastersfromwms.png)
+
 ---
 2015-09-01: Mark Johnson, Berlin Germany
 
