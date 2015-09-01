@@ -13,6 +13,7 @@ Main RasterLite2-Index Page
    * `Filling a Raster Coverage`:
       * ['RL2_LoadRaster'](RL2_LoadRaster)
       * ['RL2_LoadRasterFromDir'](RL2_LoadRasterFromDir)
+      * ['RL2_LoadRasterFromWMS']
    * `Exporting from a Raster Coverage`:
       * ['RL2_WriteGeoTiff']
 
