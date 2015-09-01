@@ -1,4 +1,4 @@
-Loading a RasterLite2 Image from a Geo-Referenced File
+Filling a Raster coverage with a specific (single) Image from a Geo-Referenced File
 
 [--> 'List of Sql-Commands'] (Home#commands) 
 
@@ -60,7 +60,7 @@ SELECT RL2_LoadRaster
 );
 ```
 
-
-2015-08-30: Mark Johnson, Berlin Germany
+---
+2015-09-01: Mark Johnson, Berlin Germany
 
 ---
