@@ -22,7 +22,7 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
    * **getmap_url**: 
    * **geom**: to define the area to retrieve
    * **wms_version**: **1.1.1** or **1.3.0**
-   * **wms_layer**:
+   * **wms_layer**: one or more layers that the wms-service may offer
    * **wms_style**: this is a style offered by the wms-service
    * **horz_res**: the resolution to store the image in the database
       * when **vert_res** is **NOT** used
