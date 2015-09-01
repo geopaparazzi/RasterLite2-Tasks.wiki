@@ -25,7 +25,7 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
    * [*vert_res*]: 
    * [*with_worldfile*]: create a world file [0=no, 1=yes]
    * [*compression*]:
-   * [*tile_sz*]:
+   * [*tile_sz*]: 256 [default], 64 [minimum]
 
 ---
 
@@ -67,8 +67,8 @@ SELECT RL2_WriteGeoTiff
  0, 
  -- compression
  'JPEG',
- -- tile_size
- 0
+ -- tile_size [Block=128x128]
+ 128
 );
 ```
 
