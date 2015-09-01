@@ -71,7 +71,7 @@ SELECT RL2_WriteGeoTiff
  128
 );
 ```
-The result in QGIS then looks like this
+The result in QGIS then looks like this:
 * background: 1750 map of Berlin
 * geometries: 1928 districts of Berlin
 * from wms source : 1928 1000 Meters around the Brandenburg Gate arial
