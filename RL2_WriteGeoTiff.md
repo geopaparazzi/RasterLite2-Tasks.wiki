@@ -41,17 +41,23 @@ SELECT RL2_WriteGeoTiff
  '../berlin_images/1928.berlin_luftbilder_1000_bb_tor.3068.tif', 
  -- image-width based on extent of polygon and base-resolution
  (
+  CastToInteger
   (
-   ST_MaxX(ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/2),3068)))-
-   ST_MinX(ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/2),3068)))
-  )/0.280053796298
+   (
+    ST_MaxX(ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/2),3068)))-
+    ST_MinX(ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/2),3068)))
+   )/0.280053796298
+  )
  ),
  -- image-height based on extent of polygon and base-resolution
  (
+  CastToInteger
   (
-   ST_MaxY(ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/2),3068)))-
-   ST_MinY(ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/2),3068)))
-  )/0.280053796298
+   (
+    ST_MaxY(ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/2),3068)))-
+    ST_MinY(ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/2),3068)))
+   )/0.280053796298
+  )
  ), 
  --- 1000 Meters around the Brandenburg Gate
  ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/2),3068)),
@@ -60,7 +66,7 @@ SELECT RL2_WriteGeoTiff
  -- no world-file
  0, 
  -- compression
- 'JPEG'
+ 'JPEG',
  -- tile_size
  0
 );
