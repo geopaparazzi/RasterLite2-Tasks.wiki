@@ -66,7 +66,7 @@ SELECT RL2_WriteGeoTiff
 );
 ```
 
-```
+---
 2015-09-01: Mark Johnson, Berlin Germany
 
 ---
