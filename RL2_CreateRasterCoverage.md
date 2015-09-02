@@ -68,7 +68,7 @@ UPDATE raster_coverages SET nodata_pixel = RL2_SetPixelValue(nodata_pixel,2,192)
 ```sql
 SELECT RL2_CreateRasterCoverage
 (
--- chosen name of raster_coverage
+ -- chosen name of raster_coverage
  '1750.berlin_schmettau', 
  -- Data-Type of Image
  'UINT8', 
