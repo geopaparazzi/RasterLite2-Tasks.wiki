@@ -74,9 +74,9 @@ SELECT RL2_WriteGeoTiff
 The result in QGIS then looks like this:
 * background: 1750 map of Berlin
 * geometries: 1928 districts of Berlin
-* from wms source : 1928 1000 Meters around the Brandenburg Gate arial
+* from wms source : 1928 1500 Meters around the Brandenburg Gate arial
 
-![Preview : 1000 Meters around the Brandenburg Gate](rl2_rastersfromwms/20150901.rastersfromwms.png)
+![Preview : 1500 Meters around the Brandenburg Gate](rl2_rasterfromwms/20150902.rasterfromwms.png)
 
 ---
 2015-09-01: Mark Johnson, Berlin Germany
