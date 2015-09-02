@@ -14,7 +14,7 @@ Main RasterLite2-Index Page
             * * `Single Styles`:
                * ['SE_RegisterRasterStyle'](SE_RegisterRasterStyle)
                * ['SE_ReloadRasterStyle'](SE_ReloadRasterStyle)
-            * * `Group Styles`: - not yet implemented?
+            * * `Group Styles`: 
                * ['SE_RegisterGroupStyle']
                * ['SE_ReloadGroupStyle']
                * ['SE_UnRegisterGroupStyle']
