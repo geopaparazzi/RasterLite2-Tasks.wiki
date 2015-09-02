@@ -8,6 +8,7 @@ Replacing an existing Raster-Style in the Database
 
 Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list]] 
    * SE_ReloadRasterStyle(**Integer style_id, BLOB BLOB style**)
+or
    * SE_ReloadRasterStyle(**Text style_name, BLOB style**)
 
 ---
