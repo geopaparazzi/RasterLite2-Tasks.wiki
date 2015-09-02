@@ -7,8 +7,7 @@ Setting of short / long description for a Raster coverage
 ---
 
 Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list]] 
-   * RL2_SetRasterCoverageInfos(**SetRasterCoverageInfos(String coverage_name, String title,
- String abstract**)
+   * RL2_SetRasterCoverageInfos(**String coverage_name, String title,String abstract**)
 
 ---
 
