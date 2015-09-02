@@ -8,13 +8,16 @@ Main RasterLite2-Index Page
 
 <a name="commands"/>
 * `Commands`: (as of 20150830)
-   * `Creating s Raster Coverage`:
-      * ['RL2_CreateRasterCoverage'](RL2_CreateRasterCoverage)
-      * ['RL2_SetRasterCoverageInfos'](RL2_SetRasterCoverageInfos)
-      * `Styles` [SE / SLD 1.1.0]:
+   * `Styles` [SE / SLD 1.1.0]:
+      * `Adding/ Updating Styles to a Database` :
          * `Raster Styles`:
             * ['SE_RegisterRasterStyle'](SE_RegisterRasterStyle)
             * ['SE_ReloadRasterStyle'](SE_ReloadRasterStyle)
+   * `Creating s Raster Coverage`:
+      * ['RL2_CreateRasterCoverage'](RL2_CreateRasterCoverage)
+      * ['RL2_SetRasterCoverageInfos'](RL2_SetRasterCoverageInfos)
+      * `Register a Styles to the Coverage` :
+         * `Raster Styles`:
             * ['SE_RegisterRasterStyledLayer'](SE_RegisterRasterStyledLayer)
    * `Filling a Raster Coverage`:
       * ['RL2_LoadRaster'](RL2_LoadRaster)
