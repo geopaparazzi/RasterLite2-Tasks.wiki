@@ -62,7 +62,7 @@ FROM SE_raster_styled_layers_view
 
 <a name="xml_style_image"/>
 When showing this in WmsLibre
-* using the [--> 'rl2se.monochrome_red - Raster-Style'] SE_RegisterRasterStyle#xml_style)
+* using the [--> 'rl2se.monochrome_red - Raster-Style'](SE_RegisterRasterStyle#xml_style)
 
 Zooming in to Pariser Platz:
 * one sees a lot of black areas
