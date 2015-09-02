@@ -38,7 +38,7 @@ SELECT SE_RegisterRasterStyle
  )
 );
 ```
-
+<a name="xml_style"/>
 **rl2se.monochrome_red.xml**
 * the value of **Name** will be used as the style_name
    * `rl2se.monochrome_red`
