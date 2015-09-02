@@ -23,12 +23,42 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
 SELECT SE_RegisterRasterStyle
 ( -- The registered Style will be identified either by its unique Style ID or by its Style Name automatically retrieved from SLD/SE XML
  XB_Create
- ( -- <Name>rl2se.DIFF1.3_2012_geo_1m</Name>
-  XB_LoadXML('../chm_geotiff/rl2se.DIFF1.3_2012_geo_1m.xml'),
+ ( -- <Name>rl2se.monochrome_red</Name>
+  XB_LoadXML
+  ( -- the external .xml file to load from
+   '../../common/source_styles/raster/rl2se.monochrome_red.xml'
+  ),
   1, -- compression
   1  -- with validation
  )
 );
+```
+
+**rl2se.monochrome_red.xml**
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<RasterSymbolizer 
+  version="1.1.0" 
+  xsi:schemaLocation="http://www.opengis.net/se http://schemas.opengis.net/se/1.1.0/Symbolizer.xsd" 
+  xmlns="http://www.opengis.net/se" 
+  xmlns:ogc="http://www.opengis.net/ogc" 
+  xmlns:xlink="http://www.w3.org/1999/xlink" 
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+ <Name>rl2se.monochrome_red</Name>
+ <Description>
+  <Title>Monochrome CTR Red</Title>
+  <Abstract>Monochrome CTR: red instead of black</Abstract>
+ </Description>
+ <Opacity>1.0</Opacity>
+ <ColorMap>
+  <Categorize fallbackValue="#ffffff">
+   <LookupValue>Rasterdata</LookupValue>
+   <Value>#ffffff</Value>
+   <Threshold>1</Threshold>
+   <Value>#ff0000</Value>
+  </Categorize>
+ </ColorMap>
+</RasterSymbolizer>
 ```
 
 ---
