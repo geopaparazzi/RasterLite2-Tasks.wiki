@@ -13,6 +13,7 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
 ---
 
 **Parameters** [*optional parameters* : **none**]:
+   * **coverage**:  chosen name of raster_coverage
    * **style_id**: the **style_id** found in `SE_raster_styles`
    * **style_name**: the **style_name** found in `SE_raster_styles`
  
@@ -38,6 +39,18 @@ SELECT SE_RegisterRasterStyledLayer
 );
 ```
 
+Afterwhich the following should show:
+```sql
+SELECT coverage_name, style_id FROM SE_raster_styled_layers
+'2010.berlin_k5_schmettau' 1
+```
+
+or
+
+```sql
+SELECT coverage_name, style_id,name,title,abstract FROM SE_raster_styled_layers_view
+'2010.berlin_k5_schmettau' 1 'rl2se.monochrome_red' 'Monochrome CTR Red' 'Monochrome CTR: red instead of black'
+```
 
 ---
 2015-09-02: Mark Johnson, Berlin Germany
