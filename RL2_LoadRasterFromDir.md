@@ -47,7 +47,7 @@ The result in QGIS then looks like this
 * geometries: presen day borders of the Toscanna
 * Geotiff : 1904-12 maps in the directory Dritte_Landesaufnahme.Toscana
 
-![Preview : 1903-1912 - Dritte Landesaufnahme (Franzisco-Josephinische) Österreich - 1:200000, Area of Toscana](rl2_rastersfromsdir/20150901.dritte_landesaufnahme_toscana_qgis.png)
+![Preview : 1903-1912 - Dritte Landesaufnahme (Franzisco-Josephinische) Österreich - 1:200000, Area of Toscana](rl2_rastersfromdir/20150901.dritte_landesaufnahme_toscana_qgis.png)
 
 ---
 2015-09-01: Mark Johnson, Berlin Germany
