@@ -17,19 +17,24 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
 ---
 
 * Sample 
-  * with short / long description
+  * The registered Style will be identified either by 
+     * its unique Style ID or 
+     * by its Style Name 
+  * automatically retrieved from SLD/SE XML
 
 ```sql
 SELECT SE_RegisterRasterStyle
-( -- The registered Style will be identified either by its unique Style ID or by its Style Name automatically retrieved from SLD/SE XML
+( --create the BLOB
  XB_Create
- ( -- <Name>rl2se.monochrome_red</Name>
+ ( -- load the external xml file
   XB_LoadXML
-  ( -- the external .xml file to load from
+  ( -- the value of 'Name' will be used as the style_name
    '../../common/source_styles/raster/rl2se.monochrome_red.xml'
   ),
-  1, -- compression
-  1  -- with validation
+  -- compression
+  1, 
+  -- with validation
+  1  
  )
 );
 ```
