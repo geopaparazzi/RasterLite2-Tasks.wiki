@@ -62,12 +62,13 @@ FROM SE_raster_styled_layers_view
 
 Zooming in to Pariser Platz:
 * one sees a lot of black areas
+   * that should be red
 
 ![Preview : Zoom to Pariser Platz](se_registerrasterstyle/20150902.monochrome_red_01.png)
 
 Zooming in further:
-* one sees black areas
-   * but some of what as black is now red
+* one still sees black areas
+   * but some of what was black, is now red
 
 ![Preview : Zoom to Brandenburg Gate](se_registerrasterstyle/20150902.monochrome_red_02.png)
 
