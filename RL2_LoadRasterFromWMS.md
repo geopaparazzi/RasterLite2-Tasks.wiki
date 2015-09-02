@@ -109,7 +109,7 @@ The result in QGIS would then looks like this:
    * 1000 meters South of the Brandenburg Gate
       * including Potsdamer Platz / Bahnhof
 
-![Preview : Area around the Brandenburg Gate](rl2_rasterfromwms/20150902.rastersfromwms.png)
+![Preview : Area around the Brandenburg Gate](rl2_rasterfromwms/20150902.rasterfromwms.png)
 
 
 
