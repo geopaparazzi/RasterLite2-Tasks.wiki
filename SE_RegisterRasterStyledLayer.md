@@ -48,8 +48,10 @@ SELECT coverage_name, style_id FROM SE_raster_styled_layers
 or
 
 ```sql
-SELECT coverage_name, style_id,name,title,abstract FROM SE_raster_styled_layers_view
-'2010.berlin_k5_schmettau' 1 'rl2se.monochrome_red' 'Monochrome CTR Red' 'Monochrome CTR: red instead of black'
+SELECT coverage_name, style_id,name,title,abstract 
+FROM SE_raster_styled_layers_view
+'2010.berlin_k5_schmettau' 1 'rl2se.monochrome_red' 
+'Monochrome CTR Red' 'Monochrome CTR: red instead of black'
 ```
 
 ---
