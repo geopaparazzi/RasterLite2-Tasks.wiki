@@ -10,6 +10,9 @@ Main RasterLite2-Index Page
 * `Commands`: (as of 20150830)
    * `Creating s Raster Coverage`:
       * ['RL2_CreateRasterCoverage'](RL2_CreateRasterCoverage)
+      * `Styles` []:
+         * `Raster Styles`:
+            * ['SE_RegisterRasterStyle'](SE_RegisterRasterStyle)
    * `Filling a Raster Coverage`:
       * ['RL2_LoadRaster'](RL2_LoadRaster)
       * ['RL2_LoadRasterFromDir'](RL2_LoadRasterFromDir)
