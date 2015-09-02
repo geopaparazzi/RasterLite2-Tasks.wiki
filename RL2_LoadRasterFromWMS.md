@@ -58,35 +58,43 @@ The following need to be extracted from the GetCapabilities results:
 
 ```sql
 SELECT RL2_LoadRasterFromWMS
-( -- Time needed to complete: 31 minutes
+( -- Time needed to complete: 4 minutes (at 5h in the morning)
  -- coverageName = Table-Name
- '1928.berlin_luftbilder_1000_bb_tor', 
+ '1928.berlin_luftbilder_1500_bb_tor', 
  -- sectionName
  --- A NULL sectionName always implies processing the whole Coverage
  '1928.Berlin_Luftbilder.0250.3068',
- -- getMapUrl [GetMap/DCPType/HTTP/Get]
+ -- getMapUrl 
  'http://fbinter.stadt-berlin.de/fb/wms/senstadt/k_luftbild1928',
  --- 1000 Meters around the Brandenburg Gate
- ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/2),3068)),
- -- wmsVersion [WMT_MS_Capabilities/version="1.1.1"]
+ -- ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/2),3068)),
+ BuildMbr
+ ( -- Area 1000 meters wide, 1500 high
+  -- 500 meters West of the Brandenburg Gate
+  (ST_MinX(ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/2),3068)))),
+  -- 1000 meters South of the Brandenburg Gate, including Potsdamer Platz/Bahnohf
+  (ST_MinY(ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/1),3068)))),
+  -- 500 meters East of the Brandenburg Gate
+  (ST_MaxX(ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/2),3068)))),
+  -- 500 meters North of the Brandenburg Gate
+  (ST_MaxY(ST_Envelope(MakeCircle(23180.811529435785,21046.90882931085,(1000/2),3068)))),
+  3068
+ ),
+ -- wmsVersion 1.3.0 '1.1.1',
  '1.1.1',
- -- wmsLayerName [Layer/Name]
+ -- wmsLayerName CASTORE_WMS
  '0',
- -- wmsLayerStyle [Layer/Style/Name]
+ -- wmsLayerStyle <Name>default</Name>
  'default',
- -- wmsImageFormat [GetMap/Format]
+ -- wmsImageFormat 
  'image/jpeg',
  -- wmsHorzPixelResolution
  0.280053796298,
  -- wmsVertPixelResolution
  0.280053796298,
- -- opaque
  0,
- -- swap_xy [1.1.1 always 0]
  0,
- -- proxy
  '',
- -- transaction
  0
 );
 ```
@@ -94,9 +102,14 @@ SELECT RL2_LoadRasterFromWMS
 The result in QGIS would then looks like this:
 * background: 1750 map of Berlin
 * geometries: 1928 districts of Berlin
-* from wms source : 1928 1000 Meters around the Brandenburg Gate arial
+* from wms source : 1928 Aerial area around the Brandenburg Gate
+   * 500 meters West of the Brandenburg Gate
+   * 500 meters North of the Brandenburg Gate
+   * 500 meters East of the Brandenburg Gate
+   * 1000 meters South of the Brandenburg Gate
+      * including Potsdamer Platz / Bahnhof
 
-![Preview : 1000 Meters around the Brandenburg Gate](rl2_rastersfromwms/20150901.rastersfromwms.png)
+![Preview : Area around the Brandenburg Gate](rl2_rasterfromwms/20150902.rastersfromwms.png)
 
 
 
