@@ -9,15 +9,38 @@ Main RasterLite2-Index Page
 <a name="commands"/>
 * `Commands`: (as of 20150830)
    * `Styles` [SE / SLD 1.1.0]:
-      * `Adding/ Updating (single) Styles to a Database` :
+      * `Adding/ Updating / Deleting Styles to a Database` :
          * `Raster Styles`:
-            * ['SE_RegisterRasterStyle'](SE_RegisterRasterStyle)
-            * ['SE_ReloadRasterStyle'](SE_ReloadRasterStyle)
+            * * `Single Styles`:
+               * ['SE_RegisterRasterStyle'](SE_RegisterRasterStyle)
+               * ['SE_ReloadRasterStyle'](SE_ReloadRasterStyle)
+            * * `Group Styles`:
+               * ['SE_RegisterGroupStyle']
+               * ['SE_ReloadGroupStyle']
+               * ['SE_UnRegisterGroupStyle']
+               * ['SE_RegisterStyledGroupStyle']
+               * ['SE_UnRegisterStyledGroupLayer']
+               * ['SE_UnRegisterStyledGroupRaster']
+         * `Paint Order Styles`:
+            * * `Group Raster`:
+               * ['SE_SetStyledGroupRasterPaintOrder']
+                  * Sets the paint order for a Raster Styled Layer within a Styled Group 
+                     * String group_name, String coverage_name,Integer paint_order
+            * * `Group Vector`:
+               * ['SE_SetStyledGroupVectorPaintOrder']
+                  * Sets the paint order for a Vector Styled Layer within a Styled Group 
+                     * String group_name, String coverage_name,Integer paint_order
+            * * `Group Layer`: 
+               * ['SE_SetStyledGroupLayerPaintOrder']
+                  * Sets the paint order for a Styled Layer within a Styled Group
+                     * Integer item_id, Integer paint_order
+                  * **Note**: [20150902] will probably fail - not yet implemented?
    * `Creating a Raster Coverage`:
       * ['RL2_CreateRasterCoverage'](RL2_CreateRasterCoverage)
       * ['RL2_SetRasterCoverageInfos'](RL2_SetRasterCoverageInfos)
       * `Register a Style to the Raster Coverage` :
          * ['SE_RegisterRasterStyledLayer'](SE_RegisterRasterStyledLayer)
+         * ['SE_ RegisterStyledGroupRaster']
    * `Filling a Raster Coverage`:
       * ['RL2_LoadRaster'](RL2_LoadRaster)
       * ['RL2_LoadRasterFromDir'](RL2_LoadRasterFromDir)
