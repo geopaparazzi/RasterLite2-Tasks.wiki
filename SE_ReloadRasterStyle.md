@@ -1,4 +1,4 @@
-Replacing an existing Raster-Style in the Database
+Replacing/Updating an existing Raster-Style in the Database
 
 [--> 'List of Sql-Commands'] (Home#commands) 
 
@@ -19,6 +19,8 @@ or
 
 or
    * **style_name**: the **style_name** found in `SE_raster_styles`
+
+and
    * **style**:  a BLOB created using XB_Create()
  
 ```sql
@@ -34,33 +36,25 @@ SELECT style_id,style_name FROM SE_raster_styles
   * automatically retrieved from SLD/SE XML
 
 ```sql
-SELECT SE_RegisterRasterStyledLayer
-(
- -- chosen name of raster_coverage
- '2010.berlin_k5_schmettau',
+SELECT SE_ReloadRasterStyle
+( 
  -- the style-name to use
- 'rl2se.monochrome_red'
+ 'rl2se.monochrome_red',
+ --create the BLOB
+ XB_Create
+ ( -- load the external xml file
+  XB_LoadXML
+  ( -- the value of 'Name' will be used as the style_name 'rl2se.monochrome_red'
+   '../../common/source_styles/raster/rl2se.monochrome_red.xml'
+  ),
+  -- compression
+  1, 
+  -- with validation
+  1  
+ )
 );
 ```
 
-Afterwhich the following should show:
-```sql
-SELECT coverage_name, style_id FROM SE_raster_styled_layers
-'2010.berlin_k5_schmettau' 1
-```
-
-or
-
-```sql
-SELECT 
- coverage_name, style_id,
- name,
- title,abstract 
-FROM SE_raster_styled_layers_view
-'2010.berlin_k5_schmettau' 1 
-'rl2se.monochrome_red' 
-'Monochrome CTR Red' 'Monochrome CTR: red instead of black'
-```
 
 ---
 2015-09-02: Mark Johnson, Berlin Germany
