@@ -35,15 +35,17 @@ SELECT SE_RegisterRasterStyle
 ```
 
 **rl2se.monochrome_red.xml**
+* the value of **Name** will be used as the style_name
+   * `rl2se.monochrome_red`
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <RasterSymbolizer 
-  version="1.1.0" 
-  xsi:schemaLocation="http://www.opengis.net/se http://schemas.opengis.net/se/1.1.0/Symbolizer.xsd" 
-  xmlns="http://www.opengis.net/se" 
-  xmlns:ogc="http://www.opengis.net/ogc" 
-  xmlns:xlink="http://www.w3.org/1999/xlink" 
-  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+ version="1.1.0" 
+ xsi:schemaLocation="http://www.opengis.net/se http://schemas.opengis.net/se/1.1.0/Symbolizer.xsd" 
+ xmlns="http://www.opengis.net/se" 
+ xmlns:ogc="http://www.opengis.net/ogc" 
+ xmlns:xlink="http://www.w3.org/1999/xlink" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
  <Name>rl2se.monochrome_red</Name>
  <Description>
   <Title>Monochrome CTR Red</Title>
