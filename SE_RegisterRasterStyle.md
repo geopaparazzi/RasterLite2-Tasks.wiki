@@ -68,6 +68,9 @@ SELECT SE_RegisterRasterStyle
 </RasterSymbolizer>
 ```
 
+The result shown in WmsLibre, can be seen here
+* using the [--> 'rl2se.monochrome_red - Raster-Style'](SE_RegisterRasterStyle#xml_style_image)
+
 ---
 2015-09-02: Mark Johnson, Berlin Germany
 
