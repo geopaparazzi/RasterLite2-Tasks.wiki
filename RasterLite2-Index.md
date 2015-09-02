@@ -13,7 +13,7 @@ Main RasterLite2-Index Page
          * `Raster Styles`:
             * ['SE_RegisterRasterStyle'](SE_RegisterRasterStyle)
             * ['SE_ReloadRasterStyle'](SE_ReloadRasterStyle)
-   * `Creating s Raster Coverage`:
+   * `Creating a Raster Coverage`:
       * ['RL2_CreateRasterCoverage'](RL2_CreateRasterCoverage)
       * ['RL2_SetRasterCoverageInfos'](RL2_SetRasterCoverageInfos)
       * `Register a Style to the Raster Coverage` :
