@@ -1,4 +1,4 @@
-Setting of short / long description for a Raster coverage
+Adding a Raster-Style in the Database from a XML-File
 
 [--> 'List of Sql-Commands'] (Home#commands) 
 
