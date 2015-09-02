@@ -13,8 +13,8 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
 
 **Parameters** [*optional parameters* : **none**]:
    * **coverage**:  chosen name of raster_coverage
-   * **title**: title [short description]
-   * **abstract**: abstract [long description]
+   * **title**: short description
+   * **abstract**: long description
 
 ---
 
