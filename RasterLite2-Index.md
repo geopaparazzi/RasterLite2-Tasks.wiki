@@ -9,7 +9,7 @@ Main RasterLite2-Index Page
 <a name="commands"/>
 * `Commands`: (as of 20150830)
    * `Styles` [SE / SLD 1.1.0]:
-      * `Adding/ Updating Styles to a Database` :
+      * `Adding/ Updating (single) Styles to a Database` :
          * `Raster Styles`:
             * ['SE_RegisterRasterStyle'](SE_RegisterRasterStyle)
             * ['SE_ReloadRasterStyle'](SE_ReloadRasterStyle)
