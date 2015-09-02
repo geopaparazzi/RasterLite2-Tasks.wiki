@@ -14,7 +14,9 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
 
 **Parameters** [*optional parameters* : **none**]:
    * **style_id**: the **style_id** found in `SE_raster_styles`
+or
    * **style_name**: the **style_name** found in `SE_raster_styles`
+   * **style**:  a BLOB created using XB_Create()
  
 ```sql
 SELECT style_id,style_name FROM SE_raster_styles
