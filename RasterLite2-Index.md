@@ -15,7 +15,8 @@ Main RasterLite2-Index Page
                * ['SE_RegisterRasterStyle'](SE_RegisterRasterStyle)
                * ['SE_ReloadRasterStyle'](SE_ReloadRasterStyle)
             * * `Group Styles`: 
-               * ['SE_RegisterGroupStyle']
+               * ['SE_RegisterGroupStyle'] (BLOB style)
+                  * how to create Blob, from xml-file?
                * ['SE_ReloadGroupStyle']
                * ['SE_UnRegisterGroupStyle']
                * ['SE_RegisterStyledGroupStyle']
@@ -40,7 +41,7 @@ Main RasterLite2-Index Page
       * ['RL2_SetRasterCoverageInfos'](RL2_SetRasterCoverageInfos)
       * `Register a Style to the Raster Coverage` :
          * ['SE_RegisterRasterStyledLayer'](SE_RegisterRasterStyledLayer)
-         * ['SE_ RegisterStyledGroupRaster']
+         * ['SE_RegisterStyledGroupRaster']               
    * `Filling a Raster Coverage`:
       * ['RL2_LoadRaster'](RL2_LoadRaster)
       * ['RL2_LoadRasterFromDir'](RL2_LoadRasterFromDir)
