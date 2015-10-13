@@ -53,11 +53,9 @@ Main RasterLite2-Index Page
 
 ---
 <a name="cutline"/> 
-* `Commands`: (as of 20150830)
-   * `Styles` [SE / SLD 1.1.0]:
 * `Planned cutline`: extension when Exporting from a Raster Coverage
-   *['Cutline-Index'](Cutline-Index)
-   *['Cutline-Test-Images'](Cutline-Test-Images)
+   * ['Cutline-Index'](Cutline-Index)
+   * ['Cutline-Test-Images'](Cutline-Test-Images)
 
 ---
 
