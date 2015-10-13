@@ -1,0 +1,32 @@
+Exporting an GeoTiff-Image from a Raster Coverage with the Cutline option
+
+[--> 'List of Sql-Commands'] (Home#commands) 
+
+[<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
+
+---
+
+For the cutline logic, the following 3 images are results after use 
+
+
+---
+
+1927 Area of Eiskeller, Berlin-Spandau, Falkensee, Brandenburg
+
+
+![1927 Area of Eiskeller, Berlin-Spandau, Falkensee, Brandenburg](rl2_cutline/images/20151013.1927.436B_43668.cutline.png)
+
+---
+1927 Area of Teufelsbruch, Eiskeller, Berlin-Spandau
+
+![1927 Area of Teufelsbruch, Eiskeller, Berlin-Spandau](rl2_cutline/images/20151013.1927.436B_43668.Eiskeller_Teufelsbruch.cutline.png)
+
+---
+1927 Minimal area for Valgrind tests
+
+![1927 Minimal area for Valgrind tests](rl2_cutline/images/20151013.1927.436B_43668.min_area.cutline.png)
+
+---
+2015-10-13: Mark Johnson, Berlin Germany
+
+---
