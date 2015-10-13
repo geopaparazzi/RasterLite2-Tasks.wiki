@@ -10,7 +10,7 @@ Cutline-Test-Images
 
 For the cutline logic, the following 2 images are being used for testing
 
-[--> 'Index Page for RasterLite2 - Commands'] (Cutline-Test-Images)
+[--> 'Test-Images used while devleoping'] (Cutline-Test-Images)
 
 ---
 
