@@ -52,6 +52,10 @@ Main RasterLite2-Index Page
       * ['RL2_WriteGeoTiff'](RL2_WriteGeoTiff)
 
 ---
+<a name="cutline"/> Exporting from a Raster Coverage
+* `Planned cutline`: extention when 
+   *['Cutline-Index'](Cutline-Index)
+---
 
 2015-09-01: Mark Johnson, Berlin Germany
 
