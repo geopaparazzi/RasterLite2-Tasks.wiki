@@ -53,10 +53,12 @@ Main RasterLite2-Index Page
 
 ---
 <a name="cutline"/> Exporting from a Raster Coverage
-* `Planned cutline`: extention when 
+* `Planned cutline`: extension when 
    *['Cutline-Index'](Cutline-Index)
+   *['Cutline-Test-Images'](Cutline-Test-Images)
+
 ---
 
-2015-09-01: Mark Johnson, Berlin Germany
+2015-10-13: Mark Johnson, Berlin Germany
 
 ---
