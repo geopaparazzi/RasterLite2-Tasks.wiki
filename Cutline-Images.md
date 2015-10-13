@@ -23,6 +23,8 @@ For the cutline logic, the following 3 images are results after use
 
 ---
 1927 Minimal area for Valgrind tests
+* 312 x 231 Pixels
+* 193 x 143 Meters (rounded)
 
 ![1927 Minimal area for Valgrind tests](rl2_cutline/images/20151013.1927.436B_43668.Eiskeller_min_area.cutline.png)
 
