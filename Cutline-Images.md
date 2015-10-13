@@ -7,7 +7,7 @@ Exporting an GeoTiff-Image from a Raster Coverage with the Cutline option
 ---
 
 For the cutline logic, the following 3 images are results after use 
-
+   * from [--> 'Cutline-Test-Images'] (Cutline-Test-Images)
 
 ---
 
