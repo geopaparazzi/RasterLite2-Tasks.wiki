@@ -52,8 +52,9 @@ Main RasterLite2-Index Page
       * ['RL2_WriteGeoTiff'](RL2_WriteGeoTiff)
 
 ---
-<a name="cutline"/> Exporting from a Raster Coverage
-* `Planned cutline`: extension when 
+<a name="cutline"/> 
+
+* `Planned cutline`: extension when Exporting from a Raster Coverage
    *['Cutline-Index'](Cutline-Index)
    *['Cutline-Test-Images'](Cutline-Test-Images)
 
