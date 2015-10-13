@@ -12,7 +12,7 @@ For the cutline logic, the following 2 images are being used for testing
 
 [--> 'Test-Images used while developing'] (Cutline-Test-Images)
 
-[--> 'Test-Images after usint the Cutline option'] (Cutline-Images)
+[--> 'Test-Images after using the Cutline option'] (Cutline-Images)
 
 ---
 
