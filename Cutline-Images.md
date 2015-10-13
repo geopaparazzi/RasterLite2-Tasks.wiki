@@ -27,6 +27,11 @@ For the cutline logic, the following 3 images are results after use
 ![1927 Minimal area for Valgrind tests](rl2_cutline/images/20151013.1927.436B_43668.Eiskeller_min_area.cutline.png)
 
 ---
+Created from
+   *  [--> 'Cutline-Test-Images'] (Cutline-Test-Images)
+
+
+---
 2015-10-13: Mark Johnson, Berlin Germany
 
 ---
