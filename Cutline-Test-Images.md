@@ -7,7 +7,7 @@ Exporting an GeoTiff-Image from a Raster Coverage
 ---
 
 For the cutline logic, the following 2 images are being used for testing
-
+   * the result of is shown here [--> 'Cutline-Images'] (Cutline-Images)
 
 ---
 
@@ -21,6 +21,10 @@ For the cutline logic, the following 2 images are being used for testing
 
 ![1927 Area of Teufelsbruch, Eiskeller, Berlin-Spandau](rl2_cutline/images/20151013.1927.436B_43668.Eiskeller_Teufelsbruch.png)
 
+
+---
+
+   * the result of is shown here [--> 'Cutline-Images'] (Cutline-Images)
 ---
 2015-10-13: Mark Johnson, Berlin Germany
 
