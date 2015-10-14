@@ -21,6 +21,11 @@ For the cutline logic, the following 2 images are being used for testing
 * These images were then (re) georeferenced with a 2010 version the **436B** map
    * in the QGIS image below, shown as the red lines
 * The geometry is based on the property found on the 2010 version the **436B** map
+   * the city district of Spandau around 1928
+      * which is a MULTIPOLYGON
+         * one POLYGON being the main district
+            * with 5 interior rings (enclaves)
+         * 6 POLYGON being enclaves
 
 
 ![1927 Area of Eiskeller, Berlin-Spandau, Falkensee, Brandenburg](rl2_cutline/images/20151013.1927.436B_43668.png)
