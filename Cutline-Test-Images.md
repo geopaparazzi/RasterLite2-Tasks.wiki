@@ -12,7 +12,6 @@ For the cutline logic, the following 2 images are being used for testing
    * the result of is shown here [--> 'Cutline-Images'] (Cutline-Images)
 
 ---
-<a name="eiskeller"/>
 1927 Area of Eiskeller, Berlin-Spandau, Falkensee, Brandenburg
 * these are 2 maps of the 1:4000 series (**4366** and **4365)
 * taken together, both maps correspond to today's 1:5000 map (**436B**)
@@ -29,24 +28,23 @@ For the cutline logic, the following 2 images are being used for testing
          * 6 POLYGON's being exclaves
             * one of which can be seen here (Lower/Right)
 
-The goal of the Cutline option will be to show:
+The goal of the ['Cutline option'] (Cutline-Images#eiskeller) will be to show:
 * main POLYGON portion
    * with the 3 enclaves being transparent
 * the second POLYGON 
    * which will be surrounded as a transparent area
 
-
+<a name="eiskeller"/>
 ![1927 Area of Eiskeller, Berlin-Spandau, Falkensee, Brandenburg](rl2_cutline/images/20151013.1927.436B_43668.png)
 
 ---
-<a name="teufelsbruch"/>
 1927 Area of Teufelsbruch, Eiskeller, Berlin-Spandau
-* shows:
+* shows the area to be ['cutout'] (Cutline-Images#teufelsbruch):
    * main POLYGON portion
       * which is only connected by a slim path 
    * the 3 enclaves 
       * with only the northern portion of the third being shown
-
+<a name="teufelsbruch"/>
 ![1927 Area of Teufelsbruch, Eiskeller, Berlin-Spandau](rl2_cutline/images/20151013.1927.436B_43668.Eiskeller_Teufelsbruch.png)
 
 
