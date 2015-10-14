@@ -37,7 +37,7 @@ For the cutline logic, the following 3 images are results after use
 ![1927 Minimal area for Valgrind tests](rl2_cutline/images/20151013.1927.436B_43668.Eiskeller_min_area.cutline.png)
 
 ---
-Last, but not least: Eisskellerweg
+Last but not least: Eiskellerweg
 * after August 1961, this path was the only connection between Eiskeller and Spandau
    * The schoolboy Erwin Schabe who, in September 1961, came home complaining that he'd been sent back by East German border guards while on his way to school along a narrow path that was surrounded by East German territory.
    * The result can be seen in the photo below, which was taken somewhere along this path
