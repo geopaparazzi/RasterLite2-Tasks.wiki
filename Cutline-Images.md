@@ -37,6 +37,16 @@ For the cutline logic, the following 3 images are results after use
 ![1927 Minimal area for Valgrind tests](rl2_cutline/images/20151013.1927.436B_43668.Eiskeller_min_area.cutline.png)
 
 ---
+Last, but not least: Eisskellerweg
+* after August 1961, this path was the only connection between Eiskeller and Spandau
+   * The schoolboy Erwin Schabe who, in September 1961, came home complaining that he'd been sent back by East German border guards while on his way to school along a narrow path that was surrounded by East German territory.
+   * The result can be seen in the photo below, which was taken somewhere along this path
+   * Years later, he admitted that he'd made up the story about being bothered by the guards because he didn't want to go to school. Of course, having a pair of armoured vehicles waiting for him every morning no doubt meant that skipping school suddenly got a whole lot harder. Fate works in funny ways sometimes.
+      * [The tank boy and the scooter man - encounters in Eiskeller] (http://journeytoberlin.com/content/the-tank-boy-and-the-scooter-man-encounters-in-eiskelle)
+
+![1927 Eiskellerweg Schoolboy](rl2_cutline/images/20151014.1927.436B_43668.Eiskellerweg_Schoolboy.png)
+
+---
 Created from
    *  [--> 'Cutline-Test-Images'] (Cutline-Test-Images)
 
