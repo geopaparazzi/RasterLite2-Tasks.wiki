@@ -40,6 +40,10 @@ The goal of the Cutline option will be to show:
 
 ---
 1927 Area of Teufelsbruch, Eiskeller, Berlin-Spandau
+* shows:
+   * main POLYGON portion
+      * which is only connected by a slim path 
+   * the 3 (the third showing only the northern portion)
 
 ![1927 Area of Teufelsbruch, Eiskeller, Berlin-Spandau](rl2_cutline/images/20151013.1927.436B_43668.Eiskeller_Teufelsbruch.png)
 
