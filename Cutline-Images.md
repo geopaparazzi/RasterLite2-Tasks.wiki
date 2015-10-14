@@ -51,6 +51,9 @@ Last but not least: Eiskellerweg
    * Years later, he admitted that he'd made up the story about being bothered by the guards because he didn't want to go to school. Of course, having a pair of armoured vehicles waiting for him every morning no doubt meant that skipping school suddenly got a whole lot harder. Fate works in funny ways sometimes.
       * [The tank boy and the scooter man - encounters in Eiskeller] (http://journeytoberlin.com/content/the-tank-boy-and-the-scooter-man-encounters-in-eiskeller)
 
+   * In the 1994 Interview he gave, he also mentioned that he actually *confessed* this at the time
+      * but everybody thought it would be better, that this should not be mentioned ...
+
 ---
 Created from
    *  [--> 'Cutline-Test-Images'] (Cutline-Test-Images)
