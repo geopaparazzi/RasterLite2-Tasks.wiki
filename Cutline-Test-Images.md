@@ -25,7 +25,9 @@ For the cutline logic, the following 2 images are being used for testing
       * which is a MULTIPOLYGON
          * one POLYGON being the main district
             * with 5 interior rings (enclaves)
-         * 6 POLYGON being enclaves
+               * 3 of which can be seen here
+         * 6 POLYGON's being exclaves
+            * one of which can be seen here (Lower/Right)
 
 
 ![1927 Area of Eiskeller, Berlin-Spandau, Falkensee, Brandenburg](rl2_cutline/images/20151013.1927.436B_43668.png)
