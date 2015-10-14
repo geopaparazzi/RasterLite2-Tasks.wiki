@@ -23,11 +23,17 @@ For the cutline logic, the following 2 images are being used for testing
 * The geometry is based on the property found on the 2010 version the **436B** map
    * the city district of Spandau around 1928
       * which is a MULTIPOLYGON
-         * one POLYGON being the main district
+         * one POLYGON being the main district (Upper/Right hand area)
             * with 5 interior rings (enclaves)
                * 3 of which can be seen here
          * 6 POLYGON's being exclaves
             * one of which can be seen here (Lower/Right)
+
+The goal of the Cutline option will be to show:
+* main POLYGON portion
+   * with the 3 enclaves being transparent
+* the second POLYGON 
+   * which will be surrounded as a transparent area
 
 
 ![1927 Area of Eiskeller, Berlin-Spandau, Falkensee, Brandenburg](rl2_cutline/images/20151013.1927.436B_43668.png)
