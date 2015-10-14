@@ -39,8 +39,8 @@ For the cutline logic, the following 3 images are results after use
 ---
 Last but not least: Eiskellerweg
 * after August 1961, this path was the only connection between Eiskeller and Spandau
-   * The schoolboy Erwin Schabe who, in September 1961, came home complaining that he'd been sent back by East German border guards while on his way to school along a narrow path that was surrounded by East German territory.
-   * The result can be seen in the photo below, which was taken somewhere along this path
+* The schoolboy Erwin Schabe who, in September 1961, came home complaining that he'd been sent back by East German border guards while on his way to school along a narrow path that was surrounded by East German territory.
+* The result can be seen in the photo below, which was taken somewhere along this path
 
 ![1927 Eiskellerweg Schoolboy](rl2_cutline/images/20151014.1927.436B_43668.Eiskellerweg_Schoolboy.png)
 
