@@ -46,7 +46,7 @@ Last, but not least: Eisskellerweg
 
 ![1927 Eiskellerweg Schoolboy](rl2_cutline/images/20151014.1927.436B_43668.Eiskellerweg_Schoolboy.png)
 
-      * [An Original artical of the day from the Chicago Tribune form 1961-08-27] (http://archives.chicagotribune.com/1961/08/27/page/6/article/troops-force-red-barricade-open-for-boy)
+[An original article of the day from the Chicago Tribune from 1961-08-27] (http://archives.chicagotribune.com/1961/08/27/page/6/article/troops-force-red-barricade-open-for-boy)
 
 ![1961 Eiskellerweg Schoolboy](rl2_cutline/images/19610827.Eiskeller_Schoolboy.png)
 ---
