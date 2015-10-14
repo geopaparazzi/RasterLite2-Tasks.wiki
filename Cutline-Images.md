@@ -52,7 +52,7 @@ Last but not least: Eiskellerweg
       * [The tank boy and the scooter man - encounters in Eiskeller] (http://journeytoberlin.com/content/the-tank-boy-and-the-scooter-man-encounters-in-eiskeller)
 
    * In the [1994 Interview] (http://www.berliner-zeitung.de/archiv/schulschwaenzer-gesteht-nach-33-jahren-seinen-streich--freiheits-kind--enttarnt,10810590,8833042.html) he gave, he also mentioned that he actually *confessed* this at the time
-      * but everybody thought it would be better, that this should not be mentioned ...
+      * but everybody thought it would be better, that this should **not** be mentioned ...
 
 ---
 Created from
