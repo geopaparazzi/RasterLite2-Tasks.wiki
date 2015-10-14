@@ -43,7 +43,8 @@ The goal of the Cutline option will be to show:
 * shows:
    * main POLYGON portion
       * which is only connected by a slim path 
-   * the 3 enclaves (with only the northern portion being shown)
+   * the 3 enclaves 
+      * with only the northern portion of the third being shown
 
 ![1927 Area of Teufelsbruch, Eiskeller, Berlin-Spandau](rl2_cutline/images/20151013.1927.436B_43668.Eiskeller_Teufelsbruch.png)
 
