@@ -14,14 +14,14 @@ For the cutline logic, the following 3 images are results after use
 ---
 <a name="eiskeller"/>
 1927 Area of Eiskeller, Berlin-Spandau, Falkensee, Brandenburg
-
+* the cutout portion of the Eiskeller area of the ['Original Image'] (Cutline-Test-Images#eiskeller):
 
 ![1927 Area of Eiskeller, Berlin-Spandau, Falkensee, Brandenburg](rl2_cutline/images/20151013.1927.436B_43668.Eiskeller.cutline.png)
 
 ---
 <a name="teufelsbruch"/>
 1927 Area of Teufelsbruch, Eiskeller, Berlin-Spandau
-* shows:
+* shows the cutout portion of the ['Original Image'] (Cutline-Test-Images#teufelsbruch):
    * main POLYGON portion
       * which is only connected by a slim path 
    * the 3 enclaves 
