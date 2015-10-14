@@ -14,6 +14,12 @@ For the cutline logic, the following 2 images are being used for testing
 ---
 
 1927 Area of Eiskeller, Berlin-Spandau, Falkensee, Brandenburg
+* these are 2 maps of the 1:4000 series (**4366** and **4365)
+* taken together, both maps correspond to today's 1:5000 map (**436B**)
+* the original images was downloaded from the WMS-Server of 
+  * [HistoMap Berlin] (http://www.histomapberlin.de/)
+* These images were then (re) georeferences with a 2010 version **436B**
+   * in QGIS shown as the red lines
 
 
 ![1927 Area of Eiskeller, Berlin-Spandau, Falkensee, Brandenburg](rl2_cutline/images/20151013.1927.436B_43668.png)
