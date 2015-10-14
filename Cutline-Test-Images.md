@@ -12,7 +12,7 @@ For the cutline logic, the following 2 images are being used for testing
    * the result of is shown here [--> 'Cutline-Images'] (Cutline-Images)
 
 ---
-
+<a name="eiskeller"/>
 1927 Area of Eiskeller, Berlin-Spandau, Falkensee, Brandenburg
 * these are 2 maps of the 1:4000 series (**4366** and **4365)
 * taken together, both maps correspond to today's 1:5000 map (**436B**)
@@ -39,6 +39,7 @@ The goal of the Cutline option will be to show:
 ![1927 Area of Eiskeller, Berlin-Spandau, Falkensee, Brandenburg](rl2_cutline/images/20151013.1927.436B_43668.png)
 
 ---
+<a name="teufelsbruch"/>
 1927 Area of Teufelsbruch, Eiskeller, Berlin-Spandau
 * shows:
    * main POLYGON portion
