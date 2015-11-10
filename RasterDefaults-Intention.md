@@ -121,7 +121,7 @@ SELECT RL2_SetRasterCoverageDefaults
 ---
 Resetting back to default values
 * possible values of 2nd parameter
-   * 0 = **all values** (Center-Point and Zoom-Levels 
+   * 0 = **all values** (Center-Point and Zoom-Levels)
    * 1 = Center-Point **only**
    * 2 = Zoom-Levels **only**
 
