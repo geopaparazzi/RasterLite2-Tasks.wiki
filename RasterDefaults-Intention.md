@@ -75,7 +75,40 @@ The original values are first calculated during
 * **RL2_LoadRaster**
 
 and updated during any following
-* **RL2_Pyramidize** or **RL2_PyramidizeMonolithic*
+* **RL2_Pyramidize** or **RL2_PyramidizeMonolithic**
+
+Afterwhich, a Database Designer, can adapt the values as needed with
+* RL2_SetRasterCoverageDefaults
+   * either with **both** Center-Point and Zoom-Levels
+   * or Center-Point **only**
+   * or Zoom-Levels **only**
+
+```sql
+SELECT RL2_SetRasterCoverageDefaults
+(
+ 'dritte_landesaufnahme_toscana', -- raster_coverage name
+ MakePoint(681582.6377649425,4849582.896019161,23032), -- cneter_point
+ 10, -- zoom_min
+ 14, -- zoom_default
+ 18  -- zoom_max
+);
+
+**Validity rules*:
+* Center-Point
+   * will be transformed to the srid of the raster_coverage when needed
+   * must be inside the raster_coverage (after possible transformation)
+      * if **not** the function will fail
+* Zoom-Levels
+   * must be between 0 and 30
+      * values **outside** this range will be **ignored**
+         * when you only want to set the **zoom_default** to **18**
+            * SELECT RL2_SetRasterCoverageDefaults('converage_name',-1,18,-1)
+   * must be between 0 and 30
+      * zoom_min < zoom_default < zoom_max
+         * if **not** the function will fail
+
+
+```
 
 ---
 2015-11-10: Mark Johnson, Berlin Germany
