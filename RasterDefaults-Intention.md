@@ -52,9 +52,17 @@ With this in mind, each `raster_coverage`, using `RasterDefaults` will store a
 
 
 ---
+For this an Sql-command has been developed to retrieve this information
+* `RL2_GetRasterCoverageDefaults`(coverage_name) 
+   * which will return 2 csv fields [separated with a `;`]
+      * center_x,center_y,center_srid [separated with a `,`]
+      * zoom_min,zoom_default,zoom_max [separated with a `,`]
 
 ```sql
-SELECT coverage_name,RL2_GetRasterCoverageDefaults(coverage_name) FROM raster_coverages;
+SELECT 
+ coverage_name,
+ RL2_GetRasterCoverageDefaults(coverage_name) 
+FROM raster_coverages;
 
 1861.world_mercators	           -1982.3723119,-1224.5405843,3395;3,5,7
 1868.rote_rathausturm_panorama	   4987.5000000,502.0000000,-1;15,17,19
