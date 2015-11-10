@@ -46,6 +46,24 @@ Many User-Friendly Applications also offer a default
 * zoom_default
 
 ---
+With this in mind, each `raster_coverage`, using `RasterDefaults` will store a 
+* default Center-Position
+* and estimated min/default/max Zoom-Level
+
+
+---
+
+```sql
+SELECT coverage_name,RL2_GetRasterCoverageDefaults(coverage_name) FROM raster_coverages;
+
+1861.world_mercators	           -1982.3723119,-1224.5405843,3395;3,5,7
+1868.rote_rathausturm_panorama	   4987.5000000,502.0000000,-1;15,17,19
+1927.436b_43668	                   6400.0000000,28000.0000000,3068;16,18,20
+dritte_landesaufnahme_toscana	   28.5000000,43.0000000,4805;10,13,16
+dritte_landesaufnahme_toscana_dir  28.5000000,43.0000000,4805;6,13,20
+```
+
+---
 2015-11-10: Mark Johnson, Berlin Germany
 
 ---
