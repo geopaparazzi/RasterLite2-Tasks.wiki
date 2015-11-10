@@ -94,7 +94,7 @@ SELECT RL2_SetRasterCoverageDefaults
 );
 ```
 
-**Validity rules*:
+**Validity rules**:
 * Center-Point
    * will be transformed to the srid of the raster_coverage when needed
    * must be inside the raster_coverage (after possible transformation)
