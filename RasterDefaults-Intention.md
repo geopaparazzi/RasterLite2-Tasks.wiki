@@ -28,7 +28,7 @@ Taking into consideration
 * that there are many Zoom-Levels Applications exist and
 * that many people essentially *know* what **Zoom 17** implies
 
-So the major goal was to offer
+The major goal was to offer
 * both Wms and Zoom-Level Applications
    * a range of Resolutions/Scale/Zooms-Levels
       * showing **usable** results
