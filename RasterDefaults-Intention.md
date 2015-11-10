@@ -71,6 +71,12 @@ dritte_landesaufnahme_toscana	   28.5000000,43.0000000,4805;10,13,16
 dritte_landesaufnahme_toscana_dir  28.5000000,43.0000000,4805;6,13,20
 ```
 
+The original values are first calculated during
+* **RL2_LoadRaster**
+
+and updated during any following
+* **RL2_Pyramidize** or **RL2_PyramidizeMonolithic*
+
 ---
 2015-11-10: Mark Johnson, Berlin Germany
 
