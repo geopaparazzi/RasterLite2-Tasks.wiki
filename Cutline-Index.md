@@ -1,4 +1,4 @@
-Cutline-Test-Images
+Cutline-Test-Images and usage of `RasterDefaults`
 
 [--> 'List of Sql-Commands'] (Home#commands) 
 
@@ -16,8 +16,11 @@ For the cutline logic, the following 2 images are being used for testing
 
 ---
 
+<a name="rasterdefaults"/> Usage of `RasterDefaults`
+[--> 'The intention'] (RasterDefaults-Intention)
+
 
 ---
-2015-10-13: Mark Johnson, Berlin Germany
+2015-11-10: Mark Johnson, Berlin Germany
 
 ---
