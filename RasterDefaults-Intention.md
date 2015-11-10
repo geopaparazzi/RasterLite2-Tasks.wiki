@@ -1,4 +1,4 @@
-`RasterDefaults` main intention
+`RasterDefaults` main Intention / Overview
 
 [--> 'List of Sql-Commands'] (Home#commands) 
 
