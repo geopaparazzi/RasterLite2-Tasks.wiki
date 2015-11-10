@@ -103,9 +103,8 @@ SELECT RL2_SetRasterCoverageDefaults
    * must be between 0 and 30
       * values **outside** this range will be **ignored**
          * when you only want to set the **zoom_default** to **18**
-            * SELECT RL2_SetRasterCoverageDefaults('converage_name',-1,18,-1)
-   * must be between 0 and 30
-      * zoom_min < zoom_default < zoom_max
+            * SELECT RL2_SetRasterCoverageDefaults('coverage_name',-1,18,-1)
+   * zoom_min **<** zoom_default **<** zoom_max
          * if **not** the function will fail
 
 
