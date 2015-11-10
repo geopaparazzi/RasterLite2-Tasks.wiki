@@ -10,7 +10,7 @@
 
 The intention is for a zoom base applications to retrieve information about usable zoom_levels
 
-RasterLite2 is indented to be a Wms-based System
+RasterLite2 is indended to be a **Wms**-based System
 * where the use of Scales and Resolutions are used to maneuver around the supported area
 
 Often such Resolutions are based on the Coordinate System being used
