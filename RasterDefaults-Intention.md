@@ -78,10 +78,10 @@ and updated during any following
 * **RL2_Pyramidize** or **RL2_PyramidizeMonolithic**
 
 Afterwhich, a Database Designer, can adapt the values as needed with
-* RL2_SetRasterCoverageDefaults
-   * either with **both** Center-Point and Zoom-Levels
-   * or Center-Point **only**
-   * or Zoom-Levels **only**
+* **RL2_SetRasterCoverageDefaults**
+   * either with **both** Center-Point and Zoom-Levels parameters
+   * or Center-Point parameter **only**
+   * or Zoom-Levels parameters **only**
 
 ```sql
 SELECT RL2_SetRasterCoverageDefaults
@@ -103,7 +103,7 @@ SELECT RL2_SetRasterCoverageDefaults
    * must be between 0 and 30
       * values **outside** this range will be **ignored**
          * when you only want to set the **zoom_default** to **18**
-            * SELECT RL2_SetRasterCoverageDefaults('coverage_name',-1,18,-1)
+            * SELECT RL2_SetRasterCoverageDefaults('coverage_name',**-1**,18,**-1**)
    * zoom_min **<** zoom_default **<** zoom_max
          * if **not** the function will fail
 
