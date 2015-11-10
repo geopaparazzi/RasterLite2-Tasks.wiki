@@ -75,14 +75,18 @@ The original values are first calculated during
    * **Center-Point** being the Center of the raster_coverage
    * **zoom_default** being based on the original raster resolution set in:
       * `x_resolution_1_1`
+         * should result in original resolution of the image (100%)
    * **zoom_min** being based on the original raster resolution set in:
       * `x_resolution_1_8` + 2 zoom_levels
          * should result in a usable **overview** of the whole raster coverage
    * **zoom_max** being based on the difference of zoom_default and zoom_min
       * zoom_max=zoom_default+(zoom_default-zoom_min)
+         * should result in a usable **enlargement** original resolution of the image (200-300%)
 
 and updated during any following
 * **RL2_Pyramidize** or **RL2_PyramidizeMonolithic**
+   * **zoom_min** being based on the original raster resolution set in:
+      * `x_resolution_1_1` of the last pyramid
 
 Afterwhich, a Database Designer, can adapt the values as needed with
 * **RL2_SetRasterCoverageDefaults**
