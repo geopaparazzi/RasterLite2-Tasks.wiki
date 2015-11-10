@@ -78,7 +78,7 @@ The original values are first calculated during
       * `x_resolution_1_1`
    * zoom_min being based on the original raster resolution set in:
       * `x_resolution_1_8` + 2 zoom_levels
-         * should result in a usable overview of the raster coverage
+         * should result in a usable overview of the whole raster coverage
    * zoom_max being based difference of zoom_default and zoom_min
       * zoom_max=zoom_default+(zoom_default-zoom_min)
 
