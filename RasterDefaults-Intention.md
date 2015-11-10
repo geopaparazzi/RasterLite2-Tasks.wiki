@@ -50,7 +50,6 @@ With this in mind, each `raster_coverage`, using `RasterDefaults` will store a
 * default Center-Position
 * and estimated min/default/max Zoom-Level
 
-
 ---
 For this an Sql-command has been developed to retrieve this information
 * `RL2_GetRasterCoverageDefaults`(coverage_name) 
@@ -73,13 +72,13 @@ dritte_landesaufnahme_toscana_dir  28.5000000,43.0000000,4805;6,13,20
 
 The original values are first calculated during
 * **RL2_LoadRaster**
-   * Center-Point being the Center of the raster_coverage
-   * zoom_default being based on the original raster resolution set in:
+   * **Center-Point** being the Center of the raster_coverage
+   * **zoom_default** being based on the original raster resolution set in:
       * `x_resolution_1_1`
-   * zoom_min being based on the original raster resolution set in:
+   * **zoom_min** being based on the original raster resolution set in:
       * `x_resolution_1_8` + 2 zoom_levels
-         * should result in a usable overview of the whole raster coverage
-   * zoom_max being based difference of zoom_default and zoom_min
+         * should result in a usable **overview** of the whole raster coverage
+   * **zoom_max** being based on the difference of zoom_default and zoom_min
       * zoom_max=zoom_default+(zoom_default-zoom_min)
 
 and updated during any following
