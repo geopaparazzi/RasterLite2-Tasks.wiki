@@ -87,11 +87,12 @@ Afterwhich, a Database Designer, can adapt the values as needed with
 SELECT RL2_SetRasterCoverageDefaults
 (
  'dritte_landesaufnahme_toscana', -- raster_coverage name
- MakePoint(681582.6377649425,4849582.896019161,23032), -- cneter_point
+ MakePoint(681582.6377649425,4849582.896019161,23032), -- center_point
  10, -- zoom_min
  14, -- zoom_default
  18  -- zoom_max
 );
+```
 
 **Validity rules*:
 * Center-Point
@@ -108,7 +109,7 @@ SELECT RL2_SetRasterCoverageDefaults
          * if **not** the function will fail
 
 
-```
+
 
 ---
 2015-11-10: Mark Johnson, Berlin Germany
