@@ -118,8 +118,19 @@ SELECT RL2_SetRasterCoverageDefaults
    * zoom_min **<** zoom_default **<** zoom_max
          * if **not** the function will fail
 
+---
+Resetting back to default values
 
-
+```sql
+SELECT RL2_SetRasterCoverageDefaults
+(
+ 'dritte_landesaufnahme_toscana', -- raster_coverage name
+-- 0 = **all values** (Center-Point and Zoom-Levels 
+-- 1 = Center-Point **only**
+-- 2 = Zoom-Levels **only**
+0 
+);
+```
 
 ---
 2015-11-10: Mark Johnson, Berlin Germany
