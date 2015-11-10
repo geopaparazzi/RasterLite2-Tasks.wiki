@@ -81,7 +81,7 @@ The original values are first calculated during
          * should result in a usable **overview** of the whole raster coverage
    * **zoom_max** being based on the difference of zoom_default and zoom_min
       * zoom_max=zoom_default+(zoom_default-zoom_min)
-         * should result in a **enlargement** original resolution of the image (ca. 400%)
+         * an **enlargement** original resolution of the image (ca. 400%)
 
 and updated during any following
 * **RL2_Pyramidize** or **RL2_PyramidizeMonolithic**
