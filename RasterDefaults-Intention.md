@@ -33,6 +33,17 @@ So the major goal was to offer
    * a range of Resolutions/Scale/Zooms-Levels
       * showing **usable** results
 
+For Wms-Clients
+* Wms 1.1.1 : **ScaleHint**
+* Wms 1.3.0 : **Min/Max-ScaleDenominator**
+
+For Zoom-Level-clients
+* zoom_min
+* zoom_max
+
+Many User-Friendly Applications also offer a default
+* (Center) Position
+* zoom_default
 
 ---
 2015-11-10: Mark Johnson, Berlin Germany
