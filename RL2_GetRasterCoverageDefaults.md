@@ -20,7 +20,7 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
          * ';' : between the center-point values and the zoom-level values
          * ',' : between the single values of the center-point or zoom-level
             * `center_x,center_y,coverage_srid;zoom_min,zoom_default.zoom_max`
-      *  1 : center point as **blob** showing internal calculation results
+      *  1 : center point as **blob** / geometry
       *  2 : center point as **ewkt**
       *  3 : **zoom_min** as integer
       *  4 : **zoom_default** as integer
