@@ -4,7 +4,7 @@ Setting of `RasterDefaults`
 
 [<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
 
-[<-- 'Cutline Index'] (Cutline-Index)
+[<-- 'Cutline / RasterDefaults Index'] (Cutline-Index)
 
 ---
 
