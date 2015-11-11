@@ -225,7 +225,7 @@ which is:
 ```sql
 SELECT RL2_WriteGeoTiff
 (
- '1927.436B_43668', 
+ coverage_name,
  '../export_images/1927.436B_43668.3068.nocut.tif', 
  0,0, -- image-size width,height (calculate)
  -- SRID=3068;POLYGON((6000 27100,8800 27100,8800 30999.99999999999,6000 30999.99999999999,6000 27100))
@@ -239,20 +239,24 @@ SELECT RL2_WriteGeoTiff
  -- resolution horz,vert (using base resolution)
  RL2_GetRasterCoverageDefaults
  ( -- return resolution_x
-  Lower('1927.436B_43668'),0,
+  coverage_name,0,
    -- from zoom_default
-  RL2_GetRasterCoverageDefaults(Lower('1927.436B_43668'),4)
+  RL2_GetRasterCoverageDefaults(coverage_name,4)
  ),
  RL2_GetRasterCoverageDefaults
  ( -- return resolution_y
-  Lower('1927.436B_43668'),1,
+  coverage_name,1,
    -- from zoom_default
-  RL2_GetRasterCoverageDefaults(Lower('1927.436B_43668'),4)
- )
+  RL2_GetRasterCoverageDefaults(coverage_name,4)
+ ),
  0,     -- no world-file
  'DEFLATE',     -- compression
  256 -- tile-size  (of tif)
-);
+)
+FROM raster_coverages
+WHERE 
+ -- coverage_name are store in Lower case
+ (coverage_name = Lower('1927.436B_43668'));
 ```
 ---
 2015-11-11: Mark Johnson, Berlin Germany
