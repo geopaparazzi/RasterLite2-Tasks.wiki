@@ -171,6 +171,7 @@ The result of the command would then look like this:
    * Note: coverage_name are stored in Lower case, so always use `Lower`
    * of the original resolution of the raster_coverage
       * which is in this case 18
+         * but in the other raster_coverage are 5,17 and 13
 
 ```sql
 SELECT
@@ -185,6 +186,25 @@ SELECT
   coverage_name,1,
    -- from zoom_default
   RL2_GetRasterCoverageDefaults(coverage_name,4)
+ ) AS resolution_y_default
+FROM raster_coverages
+WHERE 
+ -- coverage_name are store in Lower case
+ (coverage_name = Lower('1927.436B_43668'));
+
+```
+
+which bring the same result as:
+
+```sql
+SELECT
+ RL2_GetRasterCoverageDefaults
+ ( -- return resolution_x
+  coverage_name,0,18
+ ) AS resolution_x_default,
+ RL2_GetRasterCoverageDefaults
+ ( -- return resolution_y
+  coverage_name,1,18
  ) AS resolution_y_default
 FROM raster_coverages
 WHERE 
