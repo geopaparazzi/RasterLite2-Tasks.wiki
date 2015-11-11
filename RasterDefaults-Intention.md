@@ -52,7 +52,7 @@ With this in mind, each `raster_coverage`, using `RasterDefaults` will store a
 
 ---
 For this an Sql-command has been developed to retrieve this information
-* `RL2_GetRasterCoverageDefaults`(coverage_name) 
+* ['RL2_GetRasterCoverageDefaults(coverage_name)'] (RL2_GetRasterCoverageDefaults) 
    * which will return 2 csv fields [separated with a `;`]
       * center_x,center_y,center_srid [separated with a `,`]
       * zoom_min,zoom_default,zoom_max [separated with a `,`]
@@ -89,7 +89,7 @@ and updated during any following
       * `x_resolution_1_1` of the last pyramid
 
 Afterwhich, a Database Designer, can adapt the values as needed with
-* **RL2_SetRasterCoverageDefaults**
+* **['RL2_SetRasterCoverageDefaults'] (RL2_SetRasterCoverageDefaults) **
    * either with **both** Center-Point and Zoom-Levels parameters
    * or Center-Point parameter **only**
    * or Zoom-Levels parameters **only**
