@@ -71,7 +71,7 @@ dritte_landesaufnahme_toscana_dir  28.5000000,43.0000000,4805;6,13,20
 ```
 
 The original values are first calculated during
-* **RL2_LoadRaster**
+* **['RL2_LoadRaster'](RL2_LoadRaster)**
    * **Center-Point** being the Center of the raster_coverage
    * **zoom_default** being based on the original raster resolution set in:
       * `x_resolution_1_1`
@@ -84,7 +84,7 @@ The original values are first calculated during
          * an **enlargement** original resolution of the image (ca. 400%)
 
 and updated during any following
-* **RL2_Pyramidize** or **RL2_PyramidizeMonolithic**
+* **['RL2_Pyramidize'](RL2_Pyramidize)** or **['RL2_PyramidizeMonolithic'](RL2_PyramidizeMonolithic)**
    * **zoom_min** being based on the original raster resolution set in:
       * `x_resolution_1_1` of the last pyramid
 
