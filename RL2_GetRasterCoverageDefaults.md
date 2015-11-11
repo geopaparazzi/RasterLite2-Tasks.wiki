@@ -226,7 +226,7 @@ which is:
 SELECT RL2_WriteGeoTiff
 (
  coverage_name,
- '../export_images/1927.436B_43668.3068.nocut.tif', 
+ '1927.436B_43668.3068.nocut.tif', 
  0,0, -- image-size width,height (calculate)
  -- SRID=3068;POLYGON((6000 27100,8800 27100,8800 30999.99999999999,6000 30999.99999999999,6000 27100))
  BuildMbr
