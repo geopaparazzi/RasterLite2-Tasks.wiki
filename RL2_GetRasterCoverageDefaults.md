@@ -226,8 +226,8 @@ which is:
 SELECT RL2_WriteGeoTiff
 (
  coverage_name,
- '1927.436B_43668.3068.nocut.tif', 
- 0,0, -- image-size width,height (calculate)
+ coverage_name||'.'||srid||'.nocut.tif', 
+ 0,0, -- image-size width,height (will be calculate)
  -- SRID=3068;POLYGON((6000 27100,8800 27100,8800 30999.99999999999,6000 30999.99999999999,6000 27100))
  BuildMbr
  ( -- 1: Eiskeller ; 2: Teufelsbruch ; 3: minimal area of 312, 231 pixel where cut is used
@@ -258,6 +258,20 @@ WHERE
  -- coverage_name are store in Lower case
  (coverage_name = Lower('1927.436B_43668'));
 ```
+
+**Note**:
+* since the area is known
+   * using BuildMbr(6000.000,27100.000, 8020.000, 29220.000,3068)
+* and the resolution of x and y
+   * using RL2_GetRasterCoverageDefaults
+
+the size of the will be calculated automatically 
+* this is done in **r2dbms.c**
+   * **rl2_resolve_image_sanity**
+      * which will resolve all needed parameters, where possible
+      * and is used for all of the EXPORT functions 
+         * including those used in **rl2tool.c**
+
 ---
 2015-11-11: Mark Johnson, Berlin Germany
 
