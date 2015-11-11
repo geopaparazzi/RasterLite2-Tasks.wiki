@@ -72,7 +72,7 @@ SELECT RL2_SetRasterCoverageDefaults
  'dritte_landesaufnahme_toscana', -- raster_coverage name
  0 -- 0,1 or 2
 );
-
+```
 
 ---
 2015-11-11: Mark Johnson, Berlin Germany
