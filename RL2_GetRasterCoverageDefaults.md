@@ -15,16 +15,19 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
 
 **Parameters** [*optional parameters*]:
    * **coverage**:  chosen name of raster_coverage
-   * [*parm_type*]: 0,1,2,3,4,6 [return type of result]
-      * 0 : [default] - Text representation of all parms, divided by 
+   * [*parm_type*]: 0,1,2,3,4,5,13,14,15 [return type of result]
+      *  0 : [default] - Text representation of all parms, divided by 
          * ';' : between the center-point values and the zoom-level values
          * ',' : between the single values of the center-point or zoom-level
             * `center_x,center_y,coverage_srid;zoom_min,zoom_default.zoom_max`
-      * 1 : center point as blob OR text showing internal calulation results
-      * 2 : center point as ewkt
-      * 3 : zoom_min
-      * 4 : zoom_default
-      * 5 : zoom_max
+      *  1 : center point as **blob** showing internal calculation results
+      *  2 : center point as **ewkt**
+      *  3 : **zoom_min** as integer
+      *  4 : **zoom_default** as integer
+      *  5 : **zoom_max** as integer
+      * 13 : **resolution** of zoom_min as double
+      * 14 : **resolution** of zoom_default as double
+      * 15 : **resolution** of zoom_max as double
 
 ---
 
