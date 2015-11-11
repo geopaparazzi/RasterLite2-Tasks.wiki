@@ -79,11 +79,9 @@ dritte_landesaufnahme_toscana_dir       6	13	20
 ---
 
 * Sample to retrieve the Scale of min/default/max Zoom-Levels as `double`
-  * together with the raster_coverage name
 
 ```sql
 SELECT 
- coverage_name,
  RL2_GetRasterCoverageDefaults(coverage_name,13) AS scale_min,
  RL2_GetRasterCoverageDefaults(coverage_name,14) AS scale_double,
  RL2_GetRasterCoverageDefaults(coverage_name,15) AS scale_max
@@ -92,21 +90,19 @@ FROM raster_coverages;
 
 The result of the command would then look like this:
 ```sql
-1861.world_mercators	             6443393980.216690	6443393980.216690	1610848495.054173
-1868.rote_rathausturm_panorama	          17360.034720	      4340.008680             1085.002170
-1927.436b_43668	                          10726.761716	      2681.690429              670.422607
-dritte_landesaufnahme_toscana	         911991.611701	113998.951462	            113998.951462
-dritte_landesaufnahme_toscana_dir	7302825.602992	114106.650047	            114106.650047
+6443393980.216690  6443393980.216690  1610848495.054173
+     17360.034720        4340.008680        1085.002170
+     10726.761716        2681.690429         670.422607
+     911991.611701     113998.951462      113998.951462
+    7302825.602992     114106.650047      114106.650047
 ```
 
 ---
 
 * Sample to retrieve the Resolution of min/default/max Zoom-Levels as `double`
-  * together with the raster_coverage name
 
 ```sql
 SELECT 
- coverage_name,
  RL2_GetRasterCoverageDefaults(coverage_name,23) AS resolution_min,
  RL2_GetRasterCoverageDefaults(coverage_name,24) AS resolution_default,
  RL2_GetRasterCoverageDefaults(coverage_name,25) AS resolution_max
@@ -115,11 +111,11 @@ FROM raster_coverages;
 
 The result of the command would then look like this:
 ```sql
-1861.world_mercators	          1484542.589998	1484542.589998	371135.647499
-1868.rote_rathausturm_panorama	        4.000000	      1.000000	      0.250000
-1927.436b_43668	                        2.471520              0.617880	      0.154470
-dritte_landesaufnahme_toscana	        0.001888	      0.000236	      0.000029
-dritte_landesaufnahme_toscana_dir	0.030203	      0.000236	      0.000002
+1484542.589998  1484542.589998  371135.647499
+      4.000000        1.000000       0.250000
+      2.471520        0.617880       0.154470
+      0.001888        0.000236       0.000029
+      0.030203        0.000236       0.000002
 ```
 
 ---
