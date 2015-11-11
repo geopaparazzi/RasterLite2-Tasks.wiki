@@ -25,9 +25,12 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
       *  3 : **zoom_min** as integer
       *  4 : **zoom_default** as integer
       *  5 : **zoom_max** as integer
-      * 13 : **resolution** of zoom_min as double
-      * 14 : **resolution** of zoom_default as double
-      * 15 : **resolution** of zoom_max as double
+      * 13 : **scale** of zoom_min as double
+      * 14 : **scale** of zoom_default as double
+      * 15 : **scale** of zoom_max as double
+      * 23 : **resolution** of zoom_min as double
+      * 24 : **resolution** of zoom_default as double
+      * 25 : **resolution** of zoom_max as double
 
 ---
 
@@ -38,7 +41,7 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
 ```sql
 SELECT 
  coverage_name,
- RL2_GetRasterCoverageDefaults(coverage_name) 
+ RL2_GetRasterCoverageDefaults(coverage_name) AS csv_text
 FROM raster_coverages;
 ```
 
@@ -52,6 +55,32 @@ dritte_landesaufnahme_toscana	   28.5000000,43.0000000,4805;10,13,16
 dritte_landesaufnahme_toscana_dir  28.5000000,43.0000000,4805;6,13,20
 ```
 
+
+---
+
+```sql
+SELECT 
+ coverage_name,
+ RL2_GetRasterCoverageDefaults(coverage_name,3) AS zoom_min, 
+ RL2_GetRasterCoverageDefaults(coverage_name,4) AS zoom_default, 
+ RL2_GetRasterCoverageDefaults(coverage_name,5) AS zoom_max, 
+ RL2_GetRasterCoverageDefaults(coverage_name,13) AS scale_min,
+ RL2_GetRasterCoverageDefaults(coverage_name,14) AS scale_double,
+ RL2_GetRasterCoverageDefaults(coverage_name,15) AS scale_max,
+ RL2_GetRasterCoverageDefaults(coverage_name,23) AS resolution_min,
+ RL2_GetRasterCoverageDefaults(coverage_name,24) AS resolution_default,
+ RL2_GetRasterCoverageDefaults(coverage_name,25) AS resolution_max
+FROM raster_coverages;
+```
+
+
+```sql
+1861.world_mercators	3	5	7	6443393980.216690	6443393980.216690	1610848495.054173	1484542.589998	1484542.589998	371135.647499
+1868.rote_rathausturm_panorama	15	17	19	17360.034720	4340.008680	1085.002170	4.000000	1.000000	0.250000
+1927.436b_43668	16	18	20	10726.761716	2681.690429	670.422607	2.471520	0.617880	0.154470
+dritte_landesaufnahme_toscana	10	13	16	911991.611701	113998.951462	113998.951462	0.001888	0.000236	0.000029
+dritte_landesaufnahme_toscana_dir	6	13	20	7302825.602992	114106.650047	114106.650047	0.030203	0.000236	0.000002
+```
 
 ---
 2015-11-11: Mark Johnson, Berlin Germany
