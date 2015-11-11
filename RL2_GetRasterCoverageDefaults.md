@@ -9,7 +9,7 @@ Retrieving of `RasterDefaults`
 ---
 
 Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list]] 
-   * RL2_GetRasterCoverageDefaults(text coverage, int parm_type)
+   * RL2_GetRasterCoverageDefaults(text coverage, int parm_type, int zoom_level)
 
 ---
 
@@ -20,9 +20,11 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
          * ';' : between the center-point values and the zoom-level values
          * ',' : between the single values of the center-point or zoom-level
             * `center_x,center_y,coverage_srid;zoom_min,zoom_default.zoom_max`
-      *  1 : center point as **blob** / geometry
-      *  2 : center point as **ewkt**
-      *  3 : **zoom_min** as integer
+      *  1 : center point as **blob** / geometry [**without** third parameter]
+      *  2 : center point as **ewkt** [**without** third parameter]
+      *  1 : resolution_x as **double** [**with** third parameter]
+      *  2 : resolution_y as **double** [**with** third parameter]
+      *  3 : **zoom_min** as integer 
       *  4 : **zoom_default** as integer
       *  5 : **zoom_max** as integer
       * 13 : **scale** of zoom_min as double
@@ -31,6 +33,13 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
       * 23 : **resolution** of zoom_min as double
       * 24 : **resolution** of zoom_default as double
       * 25 : **resolution** of zoom_max as double
+   * [*zoom_level*]: 0-30 
+      *  parm_type = 1 : resolution_x as **double** 
+      *  parm_type = 2 : resolution_y as **double** 
+
+**Note**:
+* when resolutions are returned
+   * they correspond to the nearest resolutions found in the pyramid table
 
 ---
 
@@ -155,6 +164,70 @@ The result of the command would then look like this:
       0.030203        0.000236       0.000002
 ```
 
+
+---
+
+* Sample to retrieve the y and y Resolutions from a specific raster_coverage
+   * Note: coverage_name are stored in Lower case, so always use `Lower`
+
+```sql
+SELECT
+ RL2_GetRasterCoverageDefaults
+ ( -- return resolution_x
+  coverage_name,0,
+   -- from zoom_default
+  RL2_GetRasterCoverageDefaults(coverage_name,4)
+ ) AS resolution_x_default,
+ RL2_GetRasterCoverageDefaults
+ ( -- return resolution_y
+  coverage_name,1,
+   -- from zoom_default
+  RL2_GetRasterCoverageDefaults(coverage_name,4)
+ ) AS resolution_y_default
+FROM raster_coverages
+WHERE 
+ -- coverage_name are store in Lower case
+ (coverage_name = Lower('1927.436B_43668'));
+
+```
+
+---
+
+* Sample to create a GeoTiff, using ['RL2_WriteGeoTiff'] (RL2_WriteGeoTiff)
+   * in the original resolution of the raster_coverage
+
+```sql
+SELECT RL2_WriteGeoTiff
+(
+ '1927.436B_43668', 
+ '../export_images/1927.436B_43668.3068.nocut.tif', 
+ 0,0, -- image-size width,height (calculate)
+ -- SRID=3068;POLYGON((6000 27100,8800 27100,8800 30999.99999999999,6000 30999.99999999999,6000 27100))
+ BuildMbr
+ ( -- 1: Eiskeller ; 2: Teufelsbruch ; 3: minimal area of 312, 231 pixel where cut is used
+  6000.000,27100.000, 8020.000, 29220.000,
+  -- 6480.000,28600.000, 7490.000, 29070.000,
+  -- 7180.000,28600.000, 7373.000, 28743.000,
+  3068
+ ), -- area to extract,
+ -- resolution horz,vert (using base resolution)
+ RL2_GetRasterCoverageDefaults
+ ( -- return resolution_x
+  Lower('1927.436B_43668'),0,
+   -- from zoom_default
+  RL2_GetRasterCoverageDefaults(Lower('1927.436B_43668'),4)
+ ),
+ RL2_GetRasterCoverageDefaults
+ ( -- return resolution_y
+  Lower('1927.436B_43668'),1,
+   -- from zoom_default
+  RL2_GetRasterCoverageDefaults(Lower('1927.436B_43668'),4)
+ )
+ 0,     -- no world-file
+ 'DEFLATE',     -- compression
+ 256 -- tile-size  (of tif)
+);
+```
 ---
 2015-11-11: Mark Johnson, Berlin Germany
 
