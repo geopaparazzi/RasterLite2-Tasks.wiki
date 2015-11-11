@@ -1,8 +1,10 @@
-Filling a Raster coverage with a specific (single) Image from a Geo-Referenced File
+Retrieving of `RasterDefaults`
 
 [--> 'List of Sql-Commands'] (Home#commands) 
 
 [<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
+
+[<-- 'Cutline Index'] (Cutline-Index)
 
 ---
 
