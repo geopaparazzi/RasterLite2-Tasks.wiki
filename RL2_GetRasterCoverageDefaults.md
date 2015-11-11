@@ -260,9 +260,9 @@ WHERE
 ```
 
 **Note**:
-* since the area is known
+* since the **area** being extracted 
    * using BuildMbr(6000.000,27100.000, 8020.000, 29220.000,3068)
-* and the resolution of x and y
+* and the **resolution** of x and y is known
    * using RL2_GetRasterCoverageDefaults
 
 the **size of resulting image** will be calculated automatically 
