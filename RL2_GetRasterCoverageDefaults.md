@@ -120,8 +120,8 @@ FROM raster_coverages;
 1861.world_mercators	                1610848495  6443393980
 1868.rote_rathausturm_panorama	              1085       17360
 1927.436b_43668                                670       10726
-dritte_landesaufnahme_toscana	            113998      911991
-dritte_landesaufnahme_toscana_dir	    114106     7302825
+dritte_landesaufnahme_toscana               113998      911991
+dritte_landesaufnahme_toscana_dir           114106     7302825
 ```
 
 
