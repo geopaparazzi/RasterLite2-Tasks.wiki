@@ -169,6 +169,8 @@ The result of the command would then look like this:
 
 * Sample to retrieve the y and y Resolutions from a specific raster_coverage
    * Note: coverage_name are stored in Lower case, so always use `Lower`
+   * of the original resolution of the raster_coverage
+      * which is in this case 18
 
 ```sql
 SELECT
