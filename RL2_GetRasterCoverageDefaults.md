@@ -13,7 +13,7 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
 
 **Parameters** [*optional parameters*]:
    * **coverage**:  chosen name of raster_coverage
-   * [**parm_type**]: 0,1,2,3,4,6
+   * [*parm_type*]: 0,1,2,3,4,6 [return type]
       * 0 : [default] - Text representation of all parms, divided by 
          * ';' : between the center-point values and the zoom-level values
          * ',' : between the single values of the center-point or zoom-level
