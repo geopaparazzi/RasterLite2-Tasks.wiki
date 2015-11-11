@@ -20,7 +20,9 @@ For the cutline logic, the following 2 images are being used for testing
 
 [--> 'The intention / Basics '] (RasterDefaults-Intention)
 * [--> 'RL2_GetRasterCoverageDefaults'] (RL2_GetRasterCoverageDefaults)
+   * command to return the set values of `RasterDefaults`
 * [--> 'RL2_SetRasterCoverageDefaults'] (RL2_SetRasterCoverageDefaults)
+   * command to set the values of `RasterDefaults`
 
 ---
 2015-11-10: Mark Johnson, Berlin Germany
