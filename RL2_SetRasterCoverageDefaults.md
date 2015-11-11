@@ -59,6 +59,20 @@ SELECT RL2_SetRasterCoverageDefaults
 );
 ```
 
+---
+Resetting back to default values
+* possible values of 2nd parameter
+   * 0 = **all values** (Center-Point and Zoom-Levels)
+   * 1 = Center-Point **only**
+   * 2 = Zoom-Levels **only**
+
+```sql
+SELECT RL2_SetRasterCoverageDefaults
+(
+ 'dritte_landesaufnahme_toscana', -- raster_coverage name
+ 0 -- 0,1 or 2
+);
+
 
 ---
 2015-11-11: Mark Johnson, Berlin Germany
