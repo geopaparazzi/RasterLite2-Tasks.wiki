@@ -73,7 +73,7 @@ The result of the command would then look like this:
 1868.rote_rathausturm_panorama	       15	17	19
 1927.436b_43668	                       16	18	20
 dritte_landesaufnahme_toscana	       10	13	16
-dritte_landesaufnahme_toscana_dir	6	13	20
+dritte_landesaufnahme_toscana_dir       6	13	20
 ```
 
 ---
@@ -92,6 +92,11 @@ FROM raster_coverages;
 
 The result of the command would then look like this:
 ```sql
+1861.world_mercators	6443393980.216690	6443393980.216690	1610848495.054173
+1868.rote_rathausturm_panorama	17360.034720	4340.008680	1085.002170
+1927.436b_43668	10726.761716	2681.690429	670.422607
+dritte_landesaufnahme_toscana	911991.611701	113998.951462	113998.951462
+dritte_landesaufnahme_toscana_dir	7302825.602992	114106.650047	114106.650047
 ```
 
 ---
