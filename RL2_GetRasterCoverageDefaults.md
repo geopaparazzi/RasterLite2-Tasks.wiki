@@ -37,7 +37,6 @@ Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://w
 * Sample of default usage with
   * together with the raster_coverage name
 
-
 ```sql
 SELECT 
  coverage_name,
@@ -45,8 +44,7 @@ SELECT
 FROM raster_coverages;
 ```
 
-The result of the command would then look like this
-
+The result of the command would then look like this:
 ```sql
 1861.world_mercators	           -1982.3723119,-1224.5405843,3395;3,5,7
 1868.rote_rathausturm_panorama	   4987.5000000,502.0000000,-1;15,17,19
@@ -55,30 +53,62 @@ dritte_landesaufnahme_toscana	   28.5000000,43.0000000,4805;10,13,16
 dritte_landesaufnahme_toscana_dir  28.5000000,43.0000000,4805;6,13,20
 ```
 
-
 ---
+
+* Sample to retrieve the Zoom_Levels of min/default/max as `integer`
+  * together with the raster_coverage name
 
 ```sql
 SELECT 
+ coverage_name,
  RL2_GetRasterCoverageDefaults(coverage_name,3) AS zoom_min, 
  RL2_GetRasterCoverageDefaults(coverage_name,4) AS zoom_default, 
- RL2_GetRasterCoverageDefaults(coverage_name,5) AS zoom_max, 
+ RL2_GetRasterCoverageDefaults(coverage_name,5) AS zoom_max
+FROM raster_coverages;
+```
+
+The result of the command would then look like this:
+```sql
+1861.world_mercators	                3	5	7
+1868.rote_rathausturm_panorama	       15	17	19
+1927.436b_43668	                       16	18	20
+dritte_landesaufnahme_toscana	       10	13	16
+dritte_landesaufnahme_toscana_dir	6	13	20
+```
+
+---
+
+* Sample to retrieve the Scale of min/default/max Zoom-Levels as `double`
+  * together with the raster_coverage name
+
+```sql
+SELECT 
+ coverage_name,
  RL2_GetRasterCoverageDefaults(coverage_name,13) AS scale_min,
  RL2_GetRasterCoverageDefaults(coverage_name,14) AS scale_double,
- RL2_GetRasterCoverageDefaults(coverage_name,15) AS scale_max,
+ RL2_GetRasterCoverageDefaults(coverage_name,15) AS scale_max
+FROM raster_coverages;
+```
+
+The result of the command would then look like this:
+```sql
+```
+
+---
+
+* Sample to retrieve the Resolution of min/default/max Zoom-Levels as `double`
+  * together with the raster_coverage name
+
+```sql
+SELECT 
+ coverage_name,
  RL2_GetRasterCoverageDefaults(coverage_name,23) AS resolution_min,
  RL2_GetRasterCoverageDefaults(coverage_name,24) AS resolution_default,
  RL2_GetRasterCoverageDefaults(coverage_name,25) AS resolution_max
 FROM raster_coverages;
 ```
 
-
 ```sql
-3	5	7	6443393980.216690	6443393980.216690	1610848495.054173	1484542.589998	1484542.589998	371135.647499
-15	17	19	17360.034720	4340.008680	1085.002170	4.000000	1.000000	0.250000
-16	18	20	10726.761716	2681.690429	670.422607	2.471520	0.617880	0.154470
-10	13	16	911991.611701	113998.951462	113998.951462	0.001888	0.000236	0.000029
-6	13	20	7302825.602992	114106.650047	114106.650047	0.030203	0.000236	0.000002
 ```
 
 ---
