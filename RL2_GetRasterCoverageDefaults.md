@@ -194,7 +194,7 @@ WHERE
 
 ```
 
-which bring the same result as:
+which bring the same results as:
 
 ```sql
 SELECT
@@ -211,6 +211,10 @@ WHERE
  -- coverage_name are store in Lower case
  (coverage_name = Lower('1927.436B_43668'));
 
+```
+which is:
+```sql
+0.617880	0.617920
 ```
 
 ---
