@@ -89,7 +89,7 @@ and updated during any following
       * `x_resolution_1_1` of the last pyramid
 
 Afterwhich, a Database Designer, can adapt the values as needed with
-* **['RL2_SetRasterCoverageDefaults']** (RL2_SetRasterCoverageDefaults)
+* **['RL2_SetRasterCoverageDefaults'](RL2_SetRasterCoverageDefaults)**
    * either with **both** Center-Point and Zoom-Levels parameters
    * or Center-Point parameter **only**
    * or Zoom-Levels parameters **only**
