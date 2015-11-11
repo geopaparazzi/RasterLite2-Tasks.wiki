@@ -116,6 +116,7 @@ SELECT
 FROM raster_coverages;
 ```
 
+The result of the command would then look like this:
 ```sql
 1861.world_mercators	                1610848495  6443393980
 1868.rote_rathausturm_panorama	              1085       17360
@@ -124,6 +125,14 @@ dritte_landesaufnahme_toscana               113998      911991
 dritte_landesaufnahme_toscana_dir           114106     7302825
 ```
 
+**Note**:
+* `wmslite`, which up to now, did not support the wms-specific
+   * Wms-1.3.0: **MinScaleDenominator** and **MaxScaleDenominator**
+   * Wms-1.1.1: **ScaleHint** *min* and *max*
+      * int scale_hint_min=(int)min_scale_denominator/2004.40;
+      * int scale_hint_max=(int)max_scale_denominator/2004.40;
+
+now does so based on this function.
 
 ---
 
