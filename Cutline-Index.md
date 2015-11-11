@@ -18,7 +18,8 @@ For the cutline logic, the following 2 images are being used for testing
 
 <a name="rasterdefaults"/> Usage of `RasterDefaults`
 [--> 'The intention'] (RasterDefaults-Intention)
-
+* [--> 'RL2_GetRasterCoverageDefaults'] (RL2_GetRasterCoverageDefaults)
+* [--> 'RL2_SetRasterCoverageDefaults'] (RL2_SetRasterCoverageDefaults)
 
 ---
 2015-11-10: Mark Johnson, Berlin Germany
