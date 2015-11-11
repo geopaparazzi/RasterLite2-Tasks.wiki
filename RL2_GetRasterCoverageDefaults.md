@@ -132,7 +132,7 @@ dritte_landesaufnahme_toscana_dir           114106     7302825
       * int scale_hint_min=(int)min_scale_denominator/2004.40;
       * int scale_hint_max=(int)max_scale_denominator/2004.40;
 
-now does so based on this function.
+now does so based on this function (without casting).
 
 ---
 
