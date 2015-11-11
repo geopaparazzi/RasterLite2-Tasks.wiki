@@ -265,7 +265,7 @@ WHERE
 * and the resolution of x and y
    * using RL2_GetRasterCoverageDefaults
 
-the size of the will be calculated automatically 
+the **size of resulting image** will be calculated automatically 
 * this is done in **r2dbms.c**
    * **rl2_resolve_image_sanity**
       * which will resolve all needed parameters, where possible
