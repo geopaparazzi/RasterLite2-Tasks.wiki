@@ -72,7 +72,7 @@ Changes made in **rl2tiff.c**
 
 when EXPORTING
 * `title`, `abstract` [, `copyright`] and TIFFTAG_GDAL_NODATA
-   * will be written, when the exist
+   * will be written, when they exist
 
 **Goal**:
 * the created GeoTiff
