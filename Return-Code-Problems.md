@@ -8,19 +8,37 @@
 
 ---
 
-The intention is for a zoom base applications to retrieve information about usable zoom_levels
+A major problem while
+* searching for errors
+* understanding the flow of the Library
 
-RasterLite2 is indended to be a **Wms**-based System
-* where the use of Scales and Resolutions are used to maneuver around the supported area
+is the lack of a meaningful return code when errors occur
+*  1 : success
+*  0 : failed
+* -1 : general parameter error, otherwise not known
 
-Often such Resolutions are based on the Coordinate System being used
-* as such, a common comparison is often not possible
+is, as a general rule, all that is returned.
 
-Here Scales are more useful
-* and that is what most Wms-clients use
+Due to the complexity of tasks being completed
+* through checks are being done
+   * but the true cause is not being stored or being reported
 
-Zoom-Levels also use Scales a base for determining the Zoom-Levels 
-* *often*, but not always, **1:4000** being set as **Zoom 17**
+The time spent in searching for such errors
+* is very high
+   * so often I have build in errors codes
+      * and **i_rc** variable with a default value of 0
+      * each error determined (in the order found)
+        * receives a minus value, starting with `-1`, `-2`  etc. 
+        * or grouped according to some function typical logic
+           * in the sample below, the groups are data-types
+              * `*_BIT`, `INT*`, `UINT*` etc.
+
+One sample in **rl2tiff.c**
+* **check_tiff_origin_pixel_conversion**
+   * this function **determined** an error
+   * `RL2_LoadRaster` had failed with `-1`
+      * 2-3 hours later, I found that the error was **determined** here
+         * the **cause** of the error was elsewhere
 
 ---
 
