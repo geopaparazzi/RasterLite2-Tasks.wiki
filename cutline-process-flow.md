@@ -131,12 +131,43 @@ For tiles that are **partially** inside cutline geometry
          * together with the
             * size of the geometry
             * the database driver
-               * which is needed later for the ST_Contains command on the pixels
 
+The database driver is needed later for the ST_Contains command on the pixels
+
+**Goal*:
+* the final ST_Contains
+   * should use the **smallest possible** geometry to check
 
 ---
 **Stage 05**
 * *rl2rastersym.c* **rl2_copy_raw_pixels**
+     * calls **do_copy_raw_pixels**
+        * which will cal the needed **copy_???_raw_pixels** function
+           * passing on the 
+             * geom_cutline_blob
+             * geom_cutline_blob_sz
+             * the database handler
+
+---
+**Stage 06**
+* *rl2rastersym.c* **copy_???_raw_pixels**
+
+After the **raw** pixel has been extracted
+* and **after** all other task have been completed
+   * and the **raw** pixel is **not** transparent
+      * and a valid cutline is supplied
+         * *rl2rastersym.c* **cutline_contains_point** is called
+
+The pixel will be set to **transparent**, when `0` is returned.
+
+
+---
+**Notes**:
+* **cutline_contains_point**
+   * is the **slowest** portion of this process
+     * thus the need to get the **slimiest** possible geometry to check
+   * this functionality should **never** be used by functions such as
+      * **RL2_GetMapImageFromRaster**
 
 
 ---
