@@ -85,6 +85,15 @@ will be set inside **rl2_resolve_image_sanity**
       * for the **final** cutline geometry and an `int` for the size
          * these are set in **create_cutline_geometry**
          * and later **must** be freed by the **caller**
+      * at this point the `Crop` has been completed
+      * either the **indirect pointer** is NULL or not (and the size > 0)
+
+---
+**Stage 02**
+* once **rl2_resolve_image_sanity** has completed
+   * the **final** cutline geometry (and **not** the input cutline geometry)
+      * must be past on to the next functions (is NULL or not)
+         * when NULL, every will run exactly as before
 
 
 ---
