@@ -1,4 +1,5 @@
 Cutline-Test-Images and usage of `RasterDefaults`
+* including general Information about changes made in the proposed changes
 
 [--> 'List of Sql-Commands'] (Home#commands) 
 
@@ -25,6 +26,13 @@ For the cutline logic, the following 2 images are being used for testing
    * command to set the values of `RasterDefaults`
 
 ---
-2015-11-10: Mark Johnson, Berlin Germany
+
+<a name="return codes"/> 
+Lack of proper return codes
+
+[--> 'Return codes / Problems '] (Return-Code-Problems)
+
+---
+2015-11-12: Mark Johnson, Berlin Germany
 
 ---
