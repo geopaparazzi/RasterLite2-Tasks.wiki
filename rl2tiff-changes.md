@@ -60,9 +60,12 @@ Changes made in **rl2tiff.c**
 * *rl2import.c* **do_import_file**
    * **set_coverage_infos** will only be called
       * if the existing `title` and `abstract`
-         * have already be set by the User
+         * have **not** already be set by the User
             * value empty or '*** missing ... ***'
 
+
+**Goal**:
+* is to simplify the import process
 
 ---
 
