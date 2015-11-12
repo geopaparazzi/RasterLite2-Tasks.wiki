@@ -114,8 +114,8 @@ Sql to retrieve the needed tiles are prepared
 in the cutline geometry.
 
 **Goal**:
-* later ST_Contains calls should **only** be done on tile
-   * that are **partially** inside cutline geometry
+* later ST_Contains calls should **only** be done on tiles
+   * that are **partially** inside cutline the geometry
 
 ---
 **Stage 04**
@@ -168,7 +168,9 @@ The pixel will be set to **transparent**, when `0` is returned.
      * thus the need to get the **slimiest** possible geometry to check
    * this functionality should **never** be used by functions such as
       * **RL2_GetMapImageFromRaster**
-
+* as far has I can tell
+   * there is no speed difference between the original functions
+      * and this version when no cutline geometry is supplied
 
 ---
 
