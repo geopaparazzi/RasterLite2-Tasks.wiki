@@ -4,7 +4,7 @@
 
 [<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
 
-[<-- 'Cutline / RasterDefaults Index'] (Cutline-Index)
+[<-- 'Cutline / RasterDefaults Index'] (Cutline-Index#return_codes)
 
 ---
 
@@ -90,7 +90,7 @@ I would advice, that where needed
 
 ---
 
-[<-- 'Cutline / RasterDefaults Index'] (Cutline-Index)
+[<-- 'Cutline / RasterDefaults Index'] (Cutline-Index#return_codes)
 
 ---
 2015-11-12: Mark Johnson, Berlin Germany
