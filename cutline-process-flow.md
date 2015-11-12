@@ -92,8 +92,26 @@ will be set inside **rl2_resolve_image_sanity**
 **Stage 02**
 * once **rl2_resolve_image_sanity** has completed
    * the **final** cutline geometry (and **not** the input cutline geometry)
+      * *geom_cutline_blob and *geom_cutline_blob_sz
       * must be past on to the next functions (is NULL or not)
          * when NULL, every will run exactly as before
+
+Until **Stage 03** they are otherwise **not** used.
+
+---
+**Stage 03**
+* in *r2dbms.c* 
+   * **rl2_get_raw_raster_data_common**
+   * **get_triple_band_raw_raster_data_common**
+   * **get_mono_band_raw_raster_data_common**
+
+Sql to retrieve the needed tiles are prepared
+* here the Sql will be adapted if **geom_cutline_blob != NULL**
+   * tiles outside of the cutline will **not** be retrieved
+
+---
+**Stage 04**
+* *r2dbms.c* **rl2_load_dbms_tiles_common**
 
 
 ---
