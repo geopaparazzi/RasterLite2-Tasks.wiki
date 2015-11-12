@@ -7,7 +7,15 @@ Cutline-Test-Images and usage of `RasterDefaults`
 
 
 ---
-<a name="cutline"/> Exporting from a Raster Coverage
+<a name="cutline"/> 
+
+Cutline - Process flow
+
+[--> 'General description'] (cutline-process-flow)
+
+---
+
+Exporting from a Raster Coverage
 
 For the cutline logic, the following 2 images are being used for testing
 
