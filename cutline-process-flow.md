@@ -172,6 +172,9 @@ The pixel will be set to **transparent**, when `0` is returned.
    * there is no speed difference between the original functions
       * and this version when no cutline geometry is supplied
 
+Due the added extra parameters in the (very many) functions
+* this patch should be applied before the final portion of the development is done
+
 ---
 
 [<-- 'Cutline / RasterDefaults Index'] (Cutline-Index#cutline)
