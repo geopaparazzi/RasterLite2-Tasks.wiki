@@ -70,6 +70,19 @@ Changes made in **rl2tiff.c**
 
 ---
 
+when EXPORTING
+* `title`, `abstract` [, `copyright`] and TIFFTAG_GDAL_NODATA
+   * will be written, when the exist
+
+**Goal**:
+* the created GeoTiff
+   * should be a similar to a GDAL created GeoTiff as possible
+   * transparency, when TIFFTAG_GDAL_NODATA is used
+      * will be displayed in application (such as QGIS)
+         * that support TIFFTAG_GDAL_NODATA 
+
+---
+
 [<-- 'Cutline / RasterDefaults Index'] (Cutline-Index#code_changes)
 
 ---
