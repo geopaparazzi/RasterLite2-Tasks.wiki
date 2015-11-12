@@ -27,6 +27,14 @@ For the cutline logic, the following 2 images are being used for testing
 
 ---
 
+<a name="code_changes"/> 
+Explanations about changes in specific areas
+
+[--> 'GeoTiff / rl2tiff.c '] (rl2tiff-changes)
+
+
+---
+
 <a name="return_codes"/> 
 Lack of proper return codes
 
