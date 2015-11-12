@@ -134,7 +134,7 @@ For tiles that are **partially** inside cutline geometry
 
 The database driver is needed later for the ST_Contains command on the pixels
 
-**Goal*:
+**Goal**:
 * the final ST_Contains
    * should use the **smallest possible** geometry to check
 
