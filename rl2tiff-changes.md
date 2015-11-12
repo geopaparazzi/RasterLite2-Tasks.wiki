@@ -33,7 +33,26 @@ Changes made in **rl2tiff.c**
       * a major difference between the 2 is
          * that a GDAL-NODATA is use for **all** bands
          * where as RL2-NODATA can have a **different** value for each
-            * the above insure that these rules are applied
+            * the functions above insure 
+               * that these rules are applied
+
+**Note**:
+* to insure, that during **RL2_LoadRaster**
+   * a User-defined **nodata* in **never** overwritten by a found TIFFTAG_GDAL_NODATA
+      * *rl2sqlaux.c* ***default_nodata**
+         * will set the Pixels as Transparent (isTransparent == 1) 
+            * **isTransparent** is otherwise (for a nodata pixel) not used
+      * *rl2inport.c* **do_import_file**
+         * **set_coverage_nodata** will only be called
+            * when the existing raster_coverage nodata has (isTransparent == 1) 
+
+---
+
+* **DOCUMENTNAME**
+   * ``
+* **IMAGEDESCRIPTION**
+* **COPYRIGHT**
+
 
 ---
 
