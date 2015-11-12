@@ -17,6 +17,23 @@ Changes made in **rl2tiff.c**
 
 ---
 
+* **TIFFTAG_GDAL_NODATA**
+   * User/ Custom defined TIFFTAG support has been added
+      * this enables the use of 
+         * `TIFFGetField` and `TIFFSetField`
+   * a read and write function has been created
+      * to `translate` a GDAL_NODATA to a RL2-NODATA
+         * **fetch_gdal_nodata**
+            * reads a `rl2PixelPtr` and fills a string with the found value
+               * used when creating a GeoTiff with TIFFTAG_GDAL_NODATA
+         * **rl2_set_gdal_nodata**
+            * creates a `rl2PixelPtr` from a string received from TIFFTAG_GDAL_NODATA
+               * which can be used to set the raster_coverage nodata value
+                 * **each** band receives the same value
+      * a major difference between the 2 is
+         * that a GDAL-NODATA is use for **all** bands
+         * where as RL2-NODATA can have a **different** value for each
+            * the above insure that these rules are applied
 
 ---
 
