@@ -38,7 +38,7 @@ Changes made in **rl2tiff.c**
 
 **Note**:
 * to insure, that during **RL2_LoadRaster**
-   * a User-defined **nodata* in **never** overwritten by a found TIFFTAG_GDAL_NODATA
+   * a User-defined **nodata** in **never** overwritten by a found TIFFTAG_GDAL_NODATA
       * *rl2sqlaux.c* ***default_nodata**
          * will set the Pixels as Transparent (isTransparent == 1) 
             * **isTransparent** is otherwise (for a nodata pixel) not used
