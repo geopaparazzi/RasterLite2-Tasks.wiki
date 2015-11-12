@@ -13,7 +13,6 @@ Cutline - Process flow
    * **cutline**
    * **crop_to_cutline**
 
-
 ---
 
 **Problem 01**:
@@ -41,6 +40,51 @@ Also sanity checks for a valid cutline geometry is needed
 * and to deal with that in 27+ functions 
    * would become a maintenance **nightmare**
 
+So **Stage 01** of this task
+* was getting everything to work with **rl2_resolve_image_sanity**
+
+---
+
+**Problem 02**:
+* what conditions must be fulfilled
+  * to insure that a valid cutline geometry is being used
+
+* *r2dbms.c* **create_cutline_geometry** was created for this purpose
+   * which is **only** called from **rl2_resolve_image_sanity**
+      * **after** all other checks have been completed
+         * a **valid extent** is needed for correct results
+
+The geometry **must** be
+   * either a POLYGON or a closed LINESTRING
+      * thus also not NULL
+
+After these first conditions have been fulfilled
+* the geometry will be
+   * Transformed to the srid of the raster_coverage, when needed
+   * conversion to a XY geometry was done in the first step
+
+If Croping is **not** being used
+* the geometry will be reduced to the Area being extracted (extent)
+
+If Croping **is** being used
+* the Area being extracted will extended or reduced to the extent of the geometry
+   * which **may** cause memory problems with high resolution images 
+      * and large geometry extents
+         * for which **no** checking is done
+
+If considered valid
+* the adapted geometry
+   * and a possibly adapted Area to be extracted
+
+will be set inside **rl2_resolve_image_sanity**
+* with any needed adjustments to the image size being done
+
+**Note**:
+* **rl2_resolve_image_sanity**
+   * will receive from the *caller* a **indirect pointer**
+      * for the **final** cutline geometry and an `int` for the size
+         * these are set in **create_cutline_geometry**
+         * and later **must** be freed by the **caller**
 
 
 ---
