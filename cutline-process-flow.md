@@ -122,7 +122,7 @@ in the cutline geometry.
 * *r2dbms.c* **rl2_load_dbms_tiles_common**
 
 Here the prepared Sql will be executed and
-* the **AuxDecoder array* filled
+* the **AuxDecoder array** filled
 
 For tiles that are **partially** inside cutline geometry
 * **geom_contains == 1**
