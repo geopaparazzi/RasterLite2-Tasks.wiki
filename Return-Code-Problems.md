@@ -19,6 +19,8 @@ is the lack of a meaningful return code when errors occur
 
 is, as a general rule, all that is returned.
 
+---
+
 Due to the complexity of tasks being completed
 * through checks are being done
    * but the true cause is not being stored or being reported
@@ -36,6 +38,8 @@ The time spent in searching for such errors
            * in combination with 
               * `RGB`, `GRAYSCALE`, `PALETTE`, `MULTIBAND` etc.
 
+---
+
 One sample in **rl2tiff.c**
 * **check_tiff_origin_pixel_conversion**
    * this function **determined** an error
@@ -46,10 +50,43 @@ One sample in **rl2tiff.c**
       * to **resolve** the problem, you must know which
    * In this case it was a 1_BIT, MONOCHROME, **bitsPerSample** error
      * with a value of **16604**
+        * **bitsPerSample**: default: 1 ; maximum: 8
+           * so where does **16604** come from
+
+So after about 5-6 hours
+* the point where the error was **determined** is known
+
+The cause of the problem was elsewhere
+* **init_tiff_origin**
+   * the LIBTIFF function `TIFFGetField` for retrieving `TIFFTAG_BITSPERSAMPLE`
+      * was being used **without** checking the return code
+         * in this case the GeoTiff had no field with `TIFFTAG_BITSPERSAMPLE`
+            * in this case `1` should be set
+         * due to the missing check, garbage was returned (**16604**)
+         * this was the *only* case, where no checking was done
+    * the LIBTIFF function `TIFFGetFieldDefaulted`
+       * will return, when the GeoTiff has no `TIFFTAG` being queried
+          * the predefined default value
+             * **not** all `TIFFTAG` are supported
+                * `TIFFTAG_BITSPERSAMPLE` is, however, supported
+
+**Resolvement**:
+* in cases where `TIFFGetFieldDefaulted` 
+   * will return (without a need to check the return code) a default value
+      * `TIFFGetField` was replaced with `TIFFGetFieldDefaulted` 
+* otherwise
+   * `TIFFGetField` with the checking of the return code is used
+
 ---
 
+It was after this full work day
+* that I started to retained these return codes
+   * up to then I had removed them
+   * adding a switch/case
+      * with a short description on what the code means 
 
-
+I would advice, that where needed
+* that this system be continued
 
 ---
 2015-11-12: Mark Johnson, Berlin Germany
