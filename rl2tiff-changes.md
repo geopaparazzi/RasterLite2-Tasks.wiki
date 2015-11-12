@@ -42,16 +42,26 @@ Changes made in **rl2tiff.c**
       * *rl2sqlaux.c* ***default_nodata**
          * will set the Pixels as Transparent (isTransparent == 1) 
             * **isTransparent** is otherwise (for a nodata pixel) not used
-      * *rl2inport.c* **do_import_file**
+      * *rl2import.c* **do_import_file**
          * **set_coverage_nodata** will only be called
             * when the existing raster_coverage nodata has (isTransparent == 1) 
 
 ---
 
 * **DOCUMENTNAME**
-   * ``
+   * will be read and used as `title`
 * **IMAGEDESCRIPTION**
+   * will be read and used as `abstract`
 * **COPYRIGHT**
+   * will be read and used as `copyright`
+      * but will not be saved until a decision has been made
+         * to add such a field to **raster_coverages**
+
+* *rl2import.c* **do_import_file**
+   * **set_coverage_infos** will only be called
+      * if the existing `title` and `abstract`
+         * have already be set by the User
+            * value empty or '*** missing ... ***'
 
 
 ---
