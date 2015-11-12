@@ -107,11 +107,36 @@ Until **Stage 03** they are otherwise **not** used.
 
 Sql to retrieve the needed tiles are prepared
 * here the Sql will be adapted if **geom_cutline_blob != NULL**
-   * tiles outside of the cutline will **not** be retrieved
+   * only tiles will be retrieved that are
+      * **partially** [ST_Contains returns 0]
+      * **completely** [ST_Contains returns 1]
+
+in the cutline geometry.
+
+**Goal**:
+* later ST_Contains calls should **only** be done on tile
+   * that are **partially** inside cutline geometry
 
 ---
 **Stage 04**
 * *r2dbms.c* **rl2_load_dbms_tiles_common**
+
+Here the prepared Sql will be executed and
+* the **AuxDecoder array* filled
+
+For tiles that are **partially** inside cutline geometry
+* **geom_contains == 1**
+   * a **ST_Intersection** is done from the original cutline geometry
+      * and stored in the ** decoder->geom_cutline_blob*
+         * together with the
+            * size of the geometry
+            * the database driver
+               * which is needed later for the ST_Contains command on the pixels
+
+
+---
+**Stage 05**
+* *rl2rastersym.c* **rl2_copy_raw_pixels**
 
 
 ---
