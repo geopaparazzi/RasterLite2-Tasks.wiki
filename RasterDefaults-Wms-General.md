@@ -22,10 +22,12 @@ As described in the ['RasterDefaults'] (RasterDefaults-Intention) Page
 ...
 
 WmsLite does not require any external configuration; 
-it will directly publish any Raster Coverage found within the target database currently connected, 
+it will directly publish any Raster Coverage found within 
+the target database currently connected, 
 and any related detail is expected to be found within the same DB. 
-All this makes elementary simple and immediate deploying a someway limited 
-but absolutely genuine WMS server (i.e. for testing purposes).
+All this makes elementary simple and immediate deploying 
+a someway limited but absolutely genuine WMS server 
+(i.e. for testing purposes).
 ```
 
 ---
