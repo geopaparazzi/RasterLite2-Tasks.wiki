@@ -12,6 +12,9 @@ As described in the ['RasterDefaults'] (RasterDefaults-Intention) Page
 * the major goal of `RasterDefaults` was to assist Database Designers
    * in fine tuning a RasterLite2 Database for production/final use
 
+RasterLite2 offers 2 tools to display the result of a raster_coverage
+* which, in this proposed patch, have been adapted to also view
+   * the result of the `RasterDefaults` settings
 ---
 
 [[`wmslite`|https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=wmslite]] is defined as:
@@ -29,6 +32,20 @@ All this makes elementary simple and immediate deploying
 a someway limited but absolutely genuine WMS server 
 (i.e. for testing purposes).
 ```
+
+Here, the `GetCapabilities`, was adapted to include 5 attributes in `Layer`
+* that are **not** defined in the Wms-Specification
+   * `center_x`
+   * `center_y`
+   * `zoom_min`
+   * `zoom_default`
+   * `zoom_max`
+
+Also `wmslite.c` has been extended to support 
+* Wms 1.1.1 : **ScaleHint**
+   * calculated with a hypotenuse of 0.35mm
+      * which brings result more similar to Min/Max-ScaleDenominator
+* Wms 1.3.0 : **Min/Max-ScaleDenominator**
 
 ---
 
