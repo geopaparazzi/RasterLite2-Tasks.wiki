@@ -15,7 +15,7 @@ As described in the ['RasterDefaults'] (RasterDefaults-Intention) Page
 [[`LibreWms`|https://www.gaia-gis.it/fossil/librewms/wiki?name=LibreWmsDoc]] is defined as:
 
 ```
---- is a light-weight, elementary simple free software application implementing the functionalities of an almost complete standard compliant WMS client; in other worlds, you can use this simple tool in order to directly access an external WMS server.
+... is a light-weight, elementary simple free software application implementing the functionalities of an almost complete standard compliant WMS client; in other worlds, you can use this simple tool in order to directly access an external WMS server.
 LibreWMS simply is a thin GUI level encapsulating the WMS client internally implemented by the librasterlite2 library ...
 
 ```
