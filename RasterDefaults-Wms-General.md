@@ -15,6 +15,7 @@ As described in the ['RasterDefaults'] (RasterDefaults-Intention) Page
 RasterLite2 offers 2 tools to display the result of a raster_coverage
 * which, in this proposed patch, have been adapted to also view
    * the result of the `RasterDefaults` settings
+
 ---
 
 [[`wmslite`|https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=wmslite]] is defined as:
