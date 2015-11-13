@@ -44,9 +44,13 @@ Here, the `GetCapabilities`, was adapted to include 5 attributes in `Layer`
 
 Also `wmslite.c` has been extended to support 
 * Wms 1.1.1 : **ScaleHint**
-   * calculated with a hypotenuse of 0.35mm
+   * calculated with a hypotenuse of 0.35mm (using 2004.40)
       * which brings result more similar to Min/Max-ScaleDenominator
+      * int scale_hint_min=(int)min_scale_denominator/2004.40;
+      * int scale_hint_max=(int)max_scale_denominator/2004.40;
 * Wms 1.3.0 : **Min/Max-ScaleDenominator**
+   * which uses ['RL2_GetRasterCoverageDefaults(coverage_name)'] (RL2_GetRasterCoverageDefaults)
+      * to retrieve these values
 
 ---
 
