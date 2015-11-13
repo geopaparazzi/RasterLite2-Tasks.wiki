@@ -33,6 +33,10 @@ For the cutline logic, the following 2 images are being used for testing
 * [--> 'RL2_SetRasterCoverageDefaults'] (RL2_SetRasterCoverageDefaults)
    * command to set the values of `RasterDefaults`
 
+<a name="librewms"/> Usage in `LibreWms` and `wmslite`
+[--> 'The intention / Basics '] (RasterDefaults-Wms-General)
+
+
 ---
 
 <a name="code_changes"/> 
