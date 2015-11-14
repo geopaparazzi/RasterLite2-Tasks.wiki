@@ -100,9 +100,20 @@ To display the usage of `RasterDefaults`
          * Berlin Area: `Quadriga, Brandenburg Gate, Berlin, Germany`
          * Toscana: `Palazzo Medici Riccardi, Firenze, Italia`
    * the Zoom-Levels will be based of the received **ScaleDenominator**
-      * using **1:4000' as Zoom-Level 17**
+      * **MaxScaleDenominator** as *zoom_min*
+      * using **1:4000** as **Zoom-Level 17** : *zoom_default*
+      * **MinScaleDenominator** as *zoom_max*
 * **External** *without* **ScaleDenominator** or **ScaleHint**
    * the Center as with **ScaleDenominator** or **ScaleHint**
+   * the Zoom-Levels will be calculated
+      * **MaxScaleDenominator** will be based on the
+         * Application ClientSize and Extent 
+            * and should bring reasonable results
+      * **MinScaleDenominator** will be set to **100**
+         * due to a complete **lack** of information
+            * and should be considered very **unreliable** 
+            * using the **Trial and Error** method
+               * will be the only way to resolve this properly
 
 **Note**:
 * **ScaleDenominator**
