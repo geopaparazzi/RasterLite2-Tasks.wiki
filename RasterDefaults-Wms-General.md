@@ -98,7 +98,7 @@ To display the usage of `RasterDefaults`
    * the Center will be based on the Center of the Map-Extent reported
       * Exceptions
          * Berlin Area: `Quadriga, Brandenburg Gate, Berlin, Germany`
-         * Toscana: `Palazzo Medici Riccardi, Firenze, Italia`
+         * Toscana Area: `Palazzo Medici Riccardi, Firenze, Italia`
    * the Zoom-Levels will be based of the received **ScaleDenominator**
       * **MaxScaleDenominator** as *zoom_min*
       * using **1:4000** as **Zoom-Level 17** : *zoom_default*
