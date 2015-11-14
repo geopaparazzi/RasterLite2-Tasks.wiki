@@ -127,7 +127,7 @@ To display the usage of `RasterDefaults`
 
 ---
 **Note**:
-* both **WmsLite** and **LibreWms** are **passiv** applications
+* since both **WmsLite** and **LibreWms** are **passiv** applications
    * no change can be made to the original Database
 
 ---
