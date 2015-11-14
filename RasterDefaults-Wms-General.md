@@ -55,7 +55,7 @@ Also `wmslite.c` has been extended to support
 **Note**:
 * The RasterLite2 Database will read when WmsLite is **started**
    * any changes made to the original Database will **not** be noticed
-      * to show the effects of any **['RL2_SetRasterCoverageDefaults(coverage_name)'] (RL2_SetRasterCoverageDefaults)** that have been made
+      * to show the effects of any ['RL2_SetRasterCoverageDefaults(coverage_name)'] (RL2_SetRasterCoverageDefaults) that may have been made
          * WmsLite **must** be restarted
 
 ---
@@ -72,9 +72,21 @@ internally implemented by the librasterlite2 library ...
 
 ```
 
+**Goals**:
+* no changes to the functionality of the original program
+* add additional information to assist Database Designers 
+   * in fine tuning a RasterLite2 Database
 
+---
+To display the usage of `RasterDefaults`
+* 2 existing Dialog's have been adapted:
+   * `Open WMS Datasource`
+   * `WMS Map User Scale`
 
-
+---
+**Note**:
+* both **WmsLite** and **LibreWms** are **passiv** applications
+   * no change can be made to the original Database
 
 ---
 
