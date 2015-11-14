@@ -87,6 +87,33 @@ To display the usage of `RasterDefaults`
        <td>![Zoom-Level Combobox in WMS Map User Scale Dialog](LibreWms/images/20151114.WMS_Map_User_Scale.png)  </td><td>  ![Zoom-Level shown in WMS Map User Scale Dialog](LibreWms/images/20151114.WMS_Map_User_Scale_with_zoom_levels.png)</td></tr></table>
 
 ---
+**Wms-Sources**:
+* **RasterLite2**
+   * the Center and Zoom-Levels found in the Database will be used
+   * the Zoom-Levels 
+      * should be a reasonable reflection of the Min/Max resolutions
+         * should, however, be checked
+            * since each Map may 'react' differently to the default calulations
+* **External** with **ScaleDenominator** or **ScaleHint**
+   * the Center will be based on the Center of the Map-Extent reported
+      * Exceptions
+         * Berlin Area: `Quadriga, Brandenburg Gate, Berlin, Germany`
+         * Toscana: `Palazzo Medici Riccardi, Firenze, Italia`
+   * the Zoom-Levels will be based of the received **ScaleDenominator**
+      * using **1:4000' as Zoom-Level 17**
+* **External** *without* **ScaleDenominator** or **ScaleHint**
+   * the Center as with **ScaleDenominator** or **ScaleHint**
+
+**Note**:
+* **ScaleDenominator**
+   * my impression is, that most providers
+      * do **not** set this value with much care
+         * many Providers use the same values for all maps
+            * independent of the original Map-Resolution
+
+
+
+---
 **Note**:
 * both **WmsLite** and **LibreWms** are **passiv** applications
    * no change can be made to the original Database
