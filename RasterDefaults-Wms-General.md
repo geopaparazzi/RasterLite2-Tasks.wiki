@@ -81,7 +81,9 @@ internally implemented by the librasterlite2 library ...
 To display the usage of `RasterDefaults`
 * 2 existing Dialog's have been adapted:
    * `Open WMS Datasource`
+      * ![RasterDefaults portion of Open WMS Datasource Dialog](LibreWms/images/20151114.WMS_Datasource_Open_RasterDefaults.png)
    * `WMS Map User Scale`
+      * ![Zoome-Level shownin WMS Map User Scale Dialog](LibreWms/images/20151114.WMS_Map_User_Scale_with_zoom_levels)
 
 ---
 **Note**:
