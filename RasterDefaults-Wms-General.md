@@ -84,7 +84,7 @@ To display the usage of `RasterDefaults`
       * ![RasterDefaults portion of Open WMS Datasource Dialog](LibreWms/images/20151114.WMS_Datasource_Open_RasterDefaults.png)
    * `WMS Map User Scale`
       * <table><tr>
-       <td>![Zoom-Level Combobox in WMS Map User Scale Dialog](LibreWms/images/20151114.WMS_Map_User_Scale.png)  </td></td>  ![Zoom-Level shown in WMS Map User Scale Dialog](LibreWms/images/20151114.WMS_Map_User_Scale_with_zoom_levels.png)</td></tr></table>
+       <td>![Zoom-Level Combobox in WMS Map User Scale Dialog](LibreWms/images/20151114.WMS_Map_User_Scale.png)  </td><td>  ![Zoom-Level shown in WMS Map User Scale Dialog](LibreWms/images/20151114.WMS_Map_User_Scale_with_zoom_levels.png)</td></tr></table>
 
 ---
 **Note**:
