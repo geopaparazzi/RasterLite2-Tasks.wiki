@@ -93,6 +93,6 @@ To display the usage of `RasterDefaults`
 [<-- 'Cutline / RasterDefaults Index'] (Cutline-Index#librewms)
 
 ---
-2015-11-13: Mark Johnson, Berlin Germany
+2015-11-14: Mark Johnson, Berlin Germany
 
 ---
