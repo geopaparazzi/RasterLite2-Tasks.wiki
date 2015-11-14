@@ -55,7 +55,7 @@ Also `wmslite.c` has been extended to support
 **Note**:
 * The RasterLite2 Database will read when WmsLite is **started**
    * any changes made to the original Database will **not** be noticed
-      * to show the effects of any **RL2_GetRasterCoverageDefaults**
+      * to show the effects of any **['RL2_SetRasterCoverageDefaults(coverage_name)'] (RL2_SetRasterCoverageDefaults)** that have been made
          * WmsLite **must** be restarted
 
 ---
