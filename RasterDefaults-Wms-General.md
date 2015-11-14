@@ -111,16 +111,17 @@ To display the usage of `RasterDefaults`
             * and should bring reasonable results
       * **MinScaleDenominator** will be set to **100**
          * due to a complete **lack** of information
-            * and should be considered very **unreliable** 
-            * using the **Trial and Error** method
-               * will be the only way to resolve this properly
+            * and should therefor be considered very **unreliable** 
+         * using the **Trial and Error** method
+            * will be the only way to resolve this properly
 
 **Note**:
 * **ScaleDenominator**
    * my impression is, that most providers
-      * do **not** set this value with much care
-         * many Providers use the same values for all maps
-            * independent of the original Map-Resolution
+      * do **not** set this value with very much care
+         * many Providers use the **same** values for **all** maps
+            * irrespective of the **original** Map-Resolution
+               * which only they know
 
 
 
