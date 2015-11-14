@@ -52,6 +52,12 @@ Also `wmslite.c` has been extended to support
    * which uses ['RL2_GetRasterCoverageDefaults(coverage_name)'] (RL2_GetRasterCoverageDefaults)
       * to retrieve these values
 
+**Note**:
+* The RasterLite2 Database will read when WmsLite is **started**
+   * any changes made to the original Database will **not** be noticed
+      * to show the effects of any **RL2_GetRasterCoverageDefaults**
+         * WmsLite **must** be restarted
+
 ---
 
 [[`LibreWms`|https://www.gaia-gis.it/fossil/librewms/wiki?name=LibreWmsDoc]] is defined as:
@@ -65,6 +71,7 @@ LibreWMS simply is a thin GUI level encapsulating the WMS client
 internally implemented by the librasterlite2 library ...
 
 ```
+
 
 
 
