@@ -1,16 +1,16 @@
 `RasterDefaults` main Intention / Overview
 
-[--> 'List of Sql-Commands'] (Home#commands) 
+[--> 'List of Sql-Commands'](Home#commands) 
 
-[<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
+[<-- 'Index Page for RasterLite2 - Commands'](RasterLite2-Index#commands)
 
-[<-- 'Cutline / RasterDefaults Index'] (Cutline-Index)
+[<-- 'Cutline / RasterDefaults Index'](Cutline-Index)
 
 ---
 
 The intention is for a zoom base applications to retrieve information about usable zoom_levels
 
-RasterLite2 is indended to be a **Wms**-based System
+RasterLite2 is intended to be a **Wms**-based System
 * where the use of Scales and Resolutions are used to maneuver around the supported area
 
 Often such Resolutions are based on the Coordinate System being used
