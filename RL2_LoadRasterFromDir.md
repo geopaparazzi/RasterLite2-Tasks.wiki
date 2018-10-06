@@ -1,12 +1,12 @@
 Filling a Raster Coverage with Geo-Referenced Image-Files stored in a specific directory 
 
-[--> 'List of Sql-Commands'] (Home#commands) 
+[--> 'List of Sql-Commands'](Home#commands) 
 
-[<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
+[<-- 'Index Page for RasterLite2 - Commands'](RasterLite2-Index#commands)
 
 ---
 
-Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list]] 
+Original Documentation [`RasterLite2 SQL functions - reference list)`[(https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list) 
    * RL2_LoadRasterFromDir(text coverage, text dir_path, text file_ext, int with_worldfile,
             int force_srid, int pyramidize, int transaction)
 
