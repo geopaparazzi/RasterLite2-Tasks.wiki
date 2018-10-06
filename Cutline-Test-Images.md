@@ -53,9 +53,9 @@ The goal of the ['Cutline option'](Cutline-Images#eiskeller) will be to show:
 
 ---
 When the Cutline option is used
-   * looks like this [--> 'Cutline-Images'] (Cutline-Images)
+   * looks like this [--> 'Cutline-Images'](Cutline-Images)
 
-[<-- 'Cutline Index'] (Cutline-Index)
+[<-- 'Cutline Index'](Cutline-Index)
 
 ---
 2015-10-13: Mark Johnson, Berlin Germany
