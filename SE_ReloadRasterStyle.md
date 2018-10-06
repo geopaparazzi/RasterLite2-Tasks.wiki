@@ -1,12 +1,12 @@
 Replacing/Updating an existing Raster-Style in the Database
 
-[--> 'List of Sql-Commands'] (Home#commands) 
+[--> 'List of Sql-Commands'](Home#commands) 
 
-[<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
+[<-- 'Index Page for RasterLite2 - Commands'](RasterLite2-Index#commands)
 
 ---
 
-Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list]] 
+Original Documentation [`RasterLite2 SQL functions - reference list)`](https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list) 
    * SE_ReloadRasterStyle(**Integer style_id, BLOB BLOB style**)
 
 or
