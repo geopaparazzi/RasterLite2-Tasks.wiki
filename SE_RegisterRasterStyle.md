@@ -1,12 +1,12 @@
 Adding a Raster-Style in the Database from a XML-File
 
-[--> 'List of Sql-Commands'] (Home#commands) 
+[--> 'List of Sql-Commands'](Home#commands) 
 
-[<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
+[<-- 'Index Page for RasterLite2 - Commands'](RasterLite2-Index#commands)
 
 ---
 
-Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list]] 
+Original Documentation [`RasterLite2 SQL functions - reference list)`](https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list)
    * SE_RegisterRasterStyle(**BLOB style**)
 
 ---
@@ -39,6 +39,7 @@ SELECT SE_RegisterRasterStyle
 );
 ```
 <a name="xml_style"/>
+
 **rl2se.monochrome_red.xml**
 * the value of **Name** will be used as the style_name
    * `rl2se.monochrome_red`
