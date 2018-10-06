@@ -1,10 +1,10 @@
 Changes made in **rl2tiff.c**
 
-[--> 'List of Sql-Commands'] (Home#commands) 
+[--> 'List of Sql-Commands'](Home#commands) 
 
-[<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
+[<-- 'Index Page for RasterLite2 - Commands'](RasterLite2-Index#commands)
 
-[<-- 'Cutline / RasterDefaults Index'] (Cutline-Index#code_changes)
+[<-- 'Cutline / RasterDefaults Index'](Cutline-Index#code_changes)
 
 ---
 
@@ -83,7 +83,7 @@ when EXPORTING
 
 ---
 
-[<-- 'Cutline / RasterDefaults Index'] (Cutline-Index#code_changes)
+[<-- 'Cutline / RasterDefaults Index'](Cutline-Index#code_changes)
 
 ---
 2015-11-12: Mark Johnson, Berlin Germany
