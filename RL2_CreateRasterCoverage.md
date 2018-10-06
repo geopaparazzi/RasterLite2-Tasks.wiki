@@ -48,9 +48,9 @@ UPDATE raster_coverages SET nodata_pixel = RL2_SetPixelValue(nodata_pixel,2,192)
 ```
    * [*strict_resolution*]: 0=no, 1=yes
    * [*mixed_resolutions*]:0=no, 1=yes
-      * when using ['RL2_LoadRaster'] (RL2_LoadRaster)
+      * when using ['RL2_LoadRaster'](RL2_LoadRaster)
          * this should always be **0**
-      * when using ['RL2_LoadRasterFromdir'] (RL2_LoadRasterFromDir)
+      * when using ['RL2_LoadRasterFromdir'](RL2_LoadRasterFromDir)
          * this can be **0**
             * when all of the Images have the same resolution
                * which is *often* **not** the case
