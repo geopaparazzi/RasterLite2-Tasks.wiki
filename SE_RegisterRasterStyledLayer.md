@@ -1,12 +1,12 @@
 Setting of short / long description for a Raster coverage
 
-[--> 'List of Sql-Commands'] (Home#commands) 
+[--> 'List of Sql-Commands'](Home#commands) 
 
-[<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
+[<-- 'Index Page for RasterLite2 - Commands'](RasterLite2-Index#commands)
 
 ---
 
-Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list]] 
+Original Documentation [`RasterLite2 SQL functions - reference list)`](https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list)
    * SE_RegisterRasterStyledLayer(**String coverage_name, Integer style_id**)
    * SE_RegisterRasterStyledLayer(**String coverage_name, Text style_name**)
 
