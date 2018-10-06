@@ -1,14 +1,14 @@
 Setting of `RasterDefaults`
 
-[--> 'List of Sql-Commands'] (Home#commands) 
+[--> 'List of Sql-Commands'](Home#commands) 
 
-[<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
+[<-- 'Index Page for RasterLite2 - Commands'](RasterLite2-Index#commands)
 
-[<-- 'Cutline / RasterDefaults Index'] (Cutline-Index#rasterdefaults)
+[<-- 'Cutline / RasterDefaults Index'](Cutline-Index#rasterdefaults)
 
 ---
 
-Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list]] 
+Original Documentation [`RasterLite2 SQL functions - reference list)`](https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list)
    * RL2_SetRasterCoverageDefaults(text coverage, BLOB center_point)
    * RL2_SetRasterCoverageDefaults(text coverage, int zoom_min, int zoom_default,int zoom_max)
    * RL2_SetRasterCoverageDefaults(text coverage, BLOB center_point, int zoom_min, int zoom_default,int zoom_max)
