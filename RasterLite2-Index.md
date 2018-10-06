@@ -3,10 +3,12 @@ Main RasterLite2-Index Page
 
 ---
 <a name="database_designing"/>
+
 * `Database Designing`
-  * ['Basics and Terminology'] (RasterLite2---Basics-and-Terminology)
+  * ['Basics and Terminology'](RasterLite2---Basics-and-Terminology)
 
 <a name="commands"/>
+
 * `Commands`: (as of 20150830)
    * `Styles` [SE / SLD 1.1.0]:
       * `Adding/ Updating / Deleting Styles to a Database` :
@@ -15,7 +17,7 @@ Main RasterLite2-Index Page
                * ['SE_RegisterRasterStyle'](SE_RegisterRasterStyle)
                * ['SE_ReloadRasterStyle'](SE_ReloadRasterStyle)
             * * `Group Styles`: 
-               * ['SE_RegisterGroupStyle'] (BLOB style)
+               * ['SE_RegisterGroupStyle'](BLOB style)
                   * how to create Blob, from xml-file?
                * ['SE_ReloadGroupStyle']
                * ['SE_UnRegisterGroupStyle']
@@ -52,7 +54,8 @@ Main RasterLite2-Index Page
       * ['RL2_WriteGeoTiff'](RL2_WriteGeoTiff)
 
 ---
-<a name="cutline"/> 
+<a name="cutline"/>
+
 * `Planned cutline`: extension when Exporting from a Raster Coverage
    * ['Cutline-Index'](Cutline-Index)
    * ['Cutline-Test-Images'](Cutline-Test-Images)
