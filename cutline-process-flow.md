@@ -1,10 +1,10 @@
 Cutline - Process flow
 
-[--> 'List of Sql-Commands'] (Home#commands) 
+[--> 'List of Sql-Commands'](Home#commands) 
 
-[<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
+[<-- 'Index Page for RasterLite2 - Commands'](RasterLite2-Index#commands)
 
-[<-- 'Cutline / RasterDefaults Index'] (Cutline-Index#cutline)
+[<-- 'Cutline / RasterDefaults Index'](Cutline-Index#cutline)
 
 ---
 
