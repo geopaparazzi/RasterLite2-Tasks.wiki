@@ -32,6 +32,7 @@ Changes made in **rl2tiff.c**
                  * **each** band receives the same value
       * a major difference between the 2 is
          * that a GDAL-NODATA is use for **all** bands
+            * if only one value is given, otherwise for each band
          * where as RL2-NODATA can have a **different** value for each
             * the functions above insure 
                * that these rules are applied
