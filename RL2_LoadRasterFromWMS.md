@@ -1,12 +1,12 @@
 Filling a Raster Coverage from a WMS service
 
-[--> 'List of Sql-Commands'] (Home#commands) 
+[--> 'List of Sql-Commands'](Home#commands) 
 
-[<-- 'Index Page for RasterLite2 - Commands'] (RasterLite2-Index#commands)
+[<-- 'Index Page for RasterLite2 - Commands'](RasterLite2-Index#commands)
 
 ---
 
-Original Documentation [[`RasterLite2 SQL functions - reference list)`|https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list]] 
+Original Documentation [`RasterLite2 SQL functions - reference list)`](https://www.gaia-gis.it/fossil/librasterlite2/wiki?name=sql_reference_list) 
    * RL2_LoadRasterFromWMS(**text coverage, text section, text getmap_url,
                    BLOB geom, text wms_version, text wms_layer, 
                    text wms_style, text wms_format, double horz_res** *,
