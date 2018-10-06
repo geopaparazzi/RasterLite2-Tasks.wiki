@@ -177,7 +177,7 @@ Due the added extra parameters in the (very many) functions
 
 ---
 
-[<-- 'Cutline / RasterDefaults Index'] (Cutline-Index#cutline)
+[<-- 'Cutline / RasterDefaults Index'](Cutline-Index#cutline)
 
 ---
 2015-11-12: Mark Johnson, Berlin Germany
